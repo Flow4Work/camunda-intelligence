@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/camunda-com",
+  "crosscheck": "https://www.similarweb.com/website/camunda.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 219894,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 151309,
+      "mom": -31.19
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      41.5
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      33.1
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      9
+    ],
+    [
+      "Social",
+      "소셜",
+      6.5
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      3.9
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      2.6
+    ],
+    [
+      "Email",
+      "이메일",
+      2
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      1.3
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      17.6
+    ],
+    [
+      "Germany",
+      "독일",
+      16.6
+    ],
+    [
+      "France",
+      "프랑스",
+      7.8
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      7.1
+    ],
+    [
+      "Vietnam",
+      "베트남",
+      4.9
+    ],
+    [
+      "Others",
+      "기타",
+      46
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 97,
+    "pagesPerVisit": 2.04,
+    "bounceRate": 50.02
+  },
+  "funnelSource": "https://jobs.ashbyhq.com/camunda/63db73cf-9301-446a-8784-ace6dd30c1bf",
+  "terms": "https://camunda.com/pricing/",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/camunda.com/overview/"
+  },
+  "targets": {
+    "visits": 165000,
+    "bounceRate": 45,
+    "referralAI": 4
+  },
+  "baselineVisits": 151309
+}

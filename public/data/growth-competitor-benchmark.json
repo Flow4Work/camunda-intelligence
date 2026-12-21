@@ -1,0 +1,151 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Camunda",
+      "domain": "camunda.com",
+      "visits": 151309,
+      "mom": -31.19,
+      "search": 41.5,
+      "direct": 33.1,
+      "source": "https://vaneform.com/e/camunda-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Appian",
+      "domain": "appian.com",
+      "visits": 178872,
+      "mom": -29.57,
+      "search": 44.4,
+      "direct": 34,
+      "source": "https://vaneform.com/e/appian-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-powered process orchestration and low-code automation platform for enterprise process apps; positions itself on orchestrating AI agents, systems and people."
+    },
+    {
+      "name": "Pega",
+      "domain": "pega.com",
+      "visits": 626082,
+      "mom": -7.35,
+      "search": 15.7,
+      "direct": 55.5,
+      "source": "https://vaneform.com/e/pega-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-powered enterprise platform for workflow automation, customer engagement and legacy modernization."
+    },
+    {
+      "name": "Nintex",
+      "domain": "nintex.com",
+      "visits": 86659,
+      "mom": -21.93,
+      "search": 23.5,
+      "direct": 42.5,
+      "source": "https://vaneform.com/e/nintex-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Process management and workflow automation suite (Nintex Automation CE cloud, Automation K2 self-hosted, eSign, RPA)."
+    },
+    {
+      "name": "Temporal",
+      "domain": "temporal.io",
+      "visits": 576279,
+      "mom": -19.68,
+      "search": 17.3,
+      "direct": 43.2,
+      "source": "https://vaneform.com/e/temporal-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Developer-centric durable execution and workflow orchestration (Temporal Cloud), strong in microservice and AI-agent orchestration."
+    },
+    {
+      "name": "UiPath",
+      "domain": "uipath.com",
+      "visits": 959434,
+      "mom": -24.2,
+      "search": 20.6,
+      "direct": 55,
+      "source": "https://vaneform.com/e/uipath-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Business orchestration and automation platform (RPA, agentic AI, Maestro Automate/Orchestrate)."
+    },
+    {
+      "name": "Bizagi",
+      "domain": "bizagi.com",
+      "visits": 360906,
+      "mom": -0.84,
+      "search": 23.7,
+      "direct": 58.4,
+      "source": "https://vaneform.com/e/bizagi-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Business orchestration and low-code process automation built around BPMN; free Bizagi Modeler."
+    },
+    {
+      "name": "Flowable",
+      "domain": "flowable.com",
+      "visits": 51362,
+      "mom": -13.46,
+      "search": 30.5,
+      "direct": 40.1,
+      "source": "https://vaneform.com/e/flowable-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Agentic case platform for regulated industries, built on open BPMN/CMMN/DMN standards with a commercial platform and open-source engines."
+    },
+    {
+      "name": "Orkes",
+      "domain": "orkes.io",
+      "visits": 62325,
+      "mom": -14.52,
+      "search": 21.5,
+      "direct": 32.5,
+      "source": "https://vaneform.com/e/orkes-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Orkes Conductor: durable workflow and AI-agent orchestration by the creators of Netflix Conductor; publishes a direct 'Orkes Conductor vs Camunda and BPMN' comparison."
+    },
+    {
+      "name": "Newgen Software",
+      "domain": "newgensoft.com",
+      "visits": 28350,
+      "mom": -33.18,
+      "search": 63.8,
+      "direct": 29.7,
+      "source": "https://vaneform.com/e/newgensoft-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "NewgenONE low-code platform unifying content, processes and communications with BPM and case management."
+    },
+    {
+      "name": "Kissflow",
+      "domain": "kissflow.com",
+      "visits": 450341,
+      "mom": -11.65,
+      "search": 6.6,
+      "direct": 64.4,
+      "source": "https://vaneform.com/e/kissflow-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Low-code/no-code platform for process automation, apps and AI agents, aimed at mid-market and enterprise teams."
+    },
+    {
+      "name": "ServiceNow",
+      "domain": "servicenow.com",
+      "visits": 3496871,
+      "mom": -6.02,
+      "search": 25.6,
+      "direct": 47.4,
+      "source": "https://vaneform.com/e/servicenow-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI platform for enterprise workflow automation across IT, employee and customer workflows; broader scope than pure process orchestration."
+    }
+  ]
+}

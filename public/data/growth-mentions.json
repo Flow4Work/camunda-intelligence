@@ -1,0 +1,507 @@
+{
+  "checkedAt": "2026-12-21",
+  "contentPages": [
+    [
+      "Agentic Orchestration Platform | Camunda",
+      "에이전틱 오케스트레이션 플랫폼 | Camunda",
+      "https://camunda.com/"
+    ],
+    [
+      "Agentic Orchestration Platform for Enterprise AI | Camunda",
+      "엔터프라이즈 AI를 위한 에이전틱 오케스트레이션 플랫폼 | Camunda",
+      "https://camunda.com/platform/"
+    ],
+    [
+      "Camunda Pricing | Process Orchestration Plans | Camunda",
+      "Camunda 가격 | 프로세스 오케스트레이션 플랜 | Camunda",
+      "https://camunda.com/pricing/"
+    ],
+    [
+      "Process Orchestration Use Cases | Camunda",
+      "프로세스 오케스트레이션 활용 사례 | Camunda",
+      "https://camunda.com/platform/use-cases/"
+    ],
+    [
+      "Case Studies | Camunda",
+      "고객 사례 | Camunda",
+      "https://camunda.com/case-studies/"
+    ],
+    [
+      "What is agentic orchestration? | Camunda",
+      "에이전틱 오케스트레이션이란? | Camunda",
+      "https://camunda.com/what-is-agentic-orchestration/"
+    ],
+    [
+      "What analysts say about Camunda | Camunda",
+      "애널리스트가 말하는 Camunda | Camunda",
+      "https://camunda.com/what-analysts-say/"
+    ],
+    [
+      "Developer Hub | Camunda",
+      "개발자 허브 | Camunda",
+      "https://camunda.com/developer-hub/"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Appian",
+      "price": "Custom (per user, per month, per app)",
+      "free": [
+        "AI-powered process orchestration and low-code automation platform for enterprise process apps; positions itself on orchestrating AI agents, systems and people.",
+        "AI 기반 프로세스 오케스트레이션·로우코드 자동화 플랫폼. AI 에이전트·시스템·사람을 오케스트레이션하는 엔터프라이즈 프로세스 앱을 내세웁니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://appian.com/pricing.html",
+      "note": [
+        "AI-powered process orchestration and low-code automation platform for enterprise process apps; positions itself on orchestrating AI agents, systems and people.",
+        "AI 기반 프로세스 오케스트레이션·로우코드 자동화 플랫폼. AI 에이전트·시스템·사람을 오케스트레이션하는 엔터프라이즈 프로세스 앱을 내세웁니다."
+      ]
+    },
+    {
+      "name": "Pega",
+      "price": "—",
+      "free": [
+        "AI-powered enterprise platform for workflow automation, customer engagement and legacy modernization.",
+        "워크플로 자동화·고객 참여·레거시 현대화를 위한 AI 기반 엔터프라이즈 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://pega.com/",
+      "note": [
+        "AI-powered enterprise platform for workflow automation, customer engagement and legacy modernization.",
+        "워크플로 자동화·고객 참여·레거시 현대화를 위한 AI 기반 엔터프라이즈 플랫폼."
+      ]
+    },
+    {
+      "name": "Nintex",
+      "price": "—",
+      "free": [
+        "Process management and workflow automation suite (Nintex Automation CE cloud, Automation K2 self-hosted, eSign, RPA).",
+        "프로세스 관리·워크플로 자동화 제품군(Nintex Automation CE 클라우드, 자체 구축형 Automation K2, eSign, RPA)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://nintex.com/",
+      "note": [
+        "Process management and workflow automation suite (Nintex Automation CE cloud, Automation K2 self-hosted, eSign, RPA).",
+        "프로세스 관리·워크플로 자동화 제품군(Nintex Automation CE 클라우드, 자체 구축형 Automation K2, eSign, RPA)."
+      ]
+    },
+    {
+      "name": "Temporal",
+      "price": "Pay-as-you-go from $50 per million actions; Business from $500/mo",
+      "free": [
+        "Developer-centric durable execution and workflow orchestration (Temporal Cloud), strong in microservice and AI-agent orchestration.",
+        "개발자 중심의 내구성 있는 실행(durable execution)·워크플로 오케스트레이션(Temporal Cloud). 마이크로서비스·AI 에이전트 오케스트레이션에 강점."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://temporal.io/pricing",
+      "note": [
+        "Developer-centric durable execution and workflow orchestration (Temporal Cloud), strong in microservice and AI-agent orchestration.",
+        "개발자 중심의 내구성 있는 실행(durable execution)·워크플로 오케스트레이션(Temporal Cloud). 마이크로서비스·AI 에이전트 오케스트레이션에 강점."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Migrating from Camunda 7 CE (looking for alternatives & advice)",
+        "Migrating from Camunda 7 CE (looking for alternatives & advice)"
+      ],
+      "url": "https://www.reddit.com/r/Camunda/comments/1sn04xf/migrating_from_camunda_7_ce_looking_for/",
+      "note": [
+        "Top recent r/Camunda thread: users leaving Camunda 7 Community Edition ask for alternatives and migration advice, reflecting uncertainty about Camunda 7's future.",
+        "최근 r/Camunda 최대 화제글. Camunda 7 커뮤니티 에디션을 떠나려는 사용자들이 대안과 마이그레이션 조언을 구하며, Camunda 7의 향후 지원에 대한 불확실성을 보여준다."
+      ]
+    },
+    {
+      "title": [
+        "Camunda 7 Community Edition - fork?",
+        "Camunda 7 Community Edition - fork?"
+      ],
+      "url": "https://www.reddit.com/r/Camunda/comments/1jtiyah/camunda_7_community_edition_fork/",
+      "note": [
+        "Community discusses forking Camunda 7 CE as concern grows about its support and licensing.",
+        "Camunda 7 CE의 지원과 라이선스를 우려한 커뮤니티가 포크 가능성을 논의했다."
+      ]
+    },
+    {
+      "title": [
+        "The Camunda Open Source Scam",
+        "The Camunda Open Source Scam"
+      ],
+      "url": "https://www.reddit.com/r/Camunda/comments/xsfxbm/the_camunda_open_source_scam/",
+      "note": [
+        "Thread accusing Camunda of steering open-source users toward paid editions; a recurring trust and licensing theme.",
+        "Camunda가 오픈소스 사용자를 유료 에디션으로 유도한다는 비판 스레드로, 신뢰·라이선스 관련 반복 주제다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/camunda",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@CamundaTeam",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/camunda",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/Camunda",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/products/camunda/reviews",
+      "kind": [
+        "Review profile (4.5/5, 329 reviews)",
+        "리뷰 프로필 (4.5/5, 리뷰 329개)"
+      ]
+    },
+    {
+      "name": "Capterra",
+      "url": "https://www.capterra.com/p/145407/Camunda/",
+      "kind": [
+        "Review profile (4.4/5, 16 reviews)",
+        "리뷰 프로필 (4.4/5, 리뷰 16개)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Put IDP inside the free developer path",
+        "무료 개발자 경로 안에 IDP를 넣기"
+      ],
+      "body": [
+        "Camunda's public pricing table marks Intelligent Document Processing (IDP) as 'Not included' in the free Self-Managed Development column while it is included in Production and Cloud; RPA is at least 'Non-production' in Development. A developer who reads the IDP page and clicks 'Try free' therefore meets a feature they may not be able to try without an enterprise conversation.",
+        "캠운다 공개 가격표에서 지능형 문서 처리(IDP)는 무료 Self-Managed Development 칼럼에 'Not included'로 표시되고 Production·Cloud에는 포함된다. RPA는 Development에서 'Non-production'으로 최소한 써 볼 수 있다. IDP 페이지를 읽고 'Try free'를 누른 개발자는 엔터프라이즈 상담 없이는 만져 보지 못할 수도 있는 기능을 만나게 된다."
+      ],
+      "hypothesis": [
+        "If the free path lets a new developer build and test one extraction template on a sample invoice without a sales call, more trial accounts will publish an IDP template within 14 days and sales talks will start from a working demo.",
+        "무료 경로에서 새 개발자가 영업 통화 없이 샘플 인보이스로 추출 템플릿을 만들고 테스트할 수 있으면, 14일 내 IDP 템플릿을 게시하는 트라이얼 계정이 늘고 영업 대화도 빈 화면이 아닌 동작하는 데모에서 시작한다."
+      ],
+      "test": [
+        "A/B on the 30-day SaaS trial signup for 4 weeks (50/50, all new trial accounts). Control: current onboarding. Variant: a pre-loaded 'Invoice extraction' sample project plus a 10-minute quickstart. Primary metric: share of new trial accounts that publish an IDP template within 14 days. Stop when each arm has 2 full weekly cohorts or 200 accounts.",
+        "30일 SaaS 트라이얼 가입을 4주간 50/50 A/B로 나눈다. 대조군은 현재 온보딩, 실험군은 '인보이스 추출' 샘플 프로젝트와 10분 퀵스타트를 미리 넣어 준다. 주 지표는 14일 내 IDP 템플릿을 게시한 신규 트라이얼 계정 비율. 각 군이 주간 코호트 2개 또는 200계정에 도달하면 종료."
+      ],
+      "kpi": [
+        "Share of new trial accounts that publish an IDP template within 14 days",
+        "14일 내 IDP 템플릿을 게시한 신규 트라이얼 계정 비율"
+      ],
+      "guardrail": [
+        "Trial support tickets about IDP and the extraction error rate on the sample set do not rise; demo-request quality stays as before.",
+        "IDP 관련 트라이얼 지원 문의와 샘플 세트의 추출 오류율이 오르지 않아야 하고, 데모 신청 품질이 떨어지지 않아야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-idp-not-in-development"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "onboarding"
+        ],
+        "pages": [],
+        "keywords": 4,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Show extraction quality evidence before publish",
+        "게시 전에 추출 품질 근거를 보여주기"
+      ],
+      "body": [
+        "The posting names extraction quality, model and prompt choices, testing and trust as the hard problems of putting LLMs into customer processes. Today a template builder publishes a template from Camunda Hub with no shared evidence of how it scored on their own sample documents.",
+        "공고는 LLM을 고객 프로세스에 넣을 때의 난제로 추출 품질, 모델·프롬프트 선택, 테스팅과 신뢰를 꼽는다. 지금 템플릿 작성자는 자기 샘플 문서에서 추출이 얼마나 맞았는지 공유된 근거 없이 캠운다 허브에서 템플릿을 게시한다."
+      ],
+      "hypothesis": [
+        "If the template builder shows a per-field test run on the builder's own sample documents before publish, more templates will be published within 7 days and fewer fields will be corrected after go-live.",
+        "템플릿 작성 단계에서 작성자 본인의 샘플 문서로 필드별 테스트 실행 결과를 게시 전에 보여주면, 7일 내 게시되는 템플릿이 늘고 출시 후 필드 수정이 줄어든다."
+      ],
+      "test": [
+        "A/B inside the Hub template builder for 6 weeks, 50/50 across workspaces that create a new template. Control: current save-and-publish. Variant: a 'Test with your documents' step with field-level accuracy and validation status. Primary: template publish rate within 7 days of creation.",
+        "허브 템플릿 작성기 안에서 6주간 새 템플릿을 만드는 워크스페이스를 50/50 A/B로 나눈다. 대조군은 현재 저장·게시 흐름, 실험군은 필드별 정확도와 검증 상태를 보여주는 '내 문서로 테스트' 단계를 추가한다. 주 지표는 생성 후 7일 내 템플릿 게시율."
+      ],
+      "kpi": [
+        "Template publish rate within 7 days of creation; field correction rate after go-live",
+        "생성 후 7일 내 템플릿 게시율, 출시 후 필드 수정률"
+      ],
+      "guardrail": [
+        "Median time-to-publish does not increase by more than 20%; extraction latency on live runs does not rise.",
+        "게시까지 걸리는 중간 시간이 20% 이상 늘지 않아야 하고, 실운영 추출 지연이 오르지 않아야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "idp-template-trust"
+        ],
+        "reviewTopics": [
+          "reliability",
+          "trust"
+        ],
+        "pages": [],
+        "keywords": 5,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "A 10-minute IDP quickstart that ends in a published template",
+        "게시된 템플릿으로 끝나는 10분 IDP 퀵스타트"
+      ],
+      "body": [
+        "IDP is listed as a 'Popular' entry on docs.camunda.io, but the IDP docs open with Configure IDP, IDP concepts and IDP reference before any outcome, and the pricing FAQ describes the trial only as 'a 30-day trial of full process execution' without naming IDP.",
+        "IDP는 docs.camunda.io에서 'Popular' 항목으로 올라 있지만, IDP 문서는 결과물보다 Configure IDP, IDP concepts, IDP reference 설정·개념 설명이 먼저 나온다. 가격 FAQ도 트라이얼을 'a 30-day trial of full process execution'이라고만 설명하고 IDP는 언급하지 않는다."
+      ],
+      "hypothesis": [
+        "A copy-paste quickstart (sample invoice to published extraction template to process run) placed at the top of the IDP docs will raise docs-to-trial and trial-to-published-template conversion.",
+        "샘플 인보이스에서 게시된 추출 템플릿, 프로세스 실행까지 가는 복사·붙여넣기 퀵스타트를 IDP 문서 맨 위에 두면 문서에서 트라이얼로, 트라이얼에서 템플릿 게시로 가는 전환이 오른다."
+      ],
+      "test": [
+        "A/B on the docs.camunda.io IDP landing page for 6 weeks. Control: current page order. Variant: quickstart module above 'Configure IDP' with a copy-paste sample invoice and expected output. Measure trial_started in-session and template_published within 14 days.",
+        "docs.camunda.io IDP 랜딩 페이지에서 6주간 A/B. 대조군은 현재 순서, 실험군은 'Configure IDP' 위에 복사·붙여넣기 샘플 인보이스와 기대 출력이 담긴 퀵스타트 모듈을 둔다. 세션 내 trial_started와 14일 내 template_published를 측정."
+      ],
+      "kpi": [
+        "Docs IDP page to trial_started rate; trial to published template within 14 days",
+        "IDP 문서 페이지에서 trial_started 전환율, 트라이얼에서 14일 내 템플릿 게시율"
+      ],
+      "guardrail": [
+        "Docs page bounce rate does not get worse; configuration questions to support do not increase.",
+        "문서 페이지 이탈률이 나빠지지 않아야 하고, 지원팀에 오는 설정 관련 질문이 늘지 않아야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "docs-idp-quickstart"
+        ],
+        "reviewTopics": [
+          "onboarding"
+        ],
+        "pages": [],
+        "keywords": 2,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "RPA page: give developers a script they can run, not only 'Talk to sales'",
+        "RPA 페이지: 'Talk to sales'만이 아니라 바로 돌릴 수 있는 스크립트를"
+      ],
+      "body": [
+        "The Camunda RPA page leads with 'Talk to sales' and a 'Try free' button and proves its case through narrative (orchestrate existing bots, one audit trail). The pricing table lists RPA as 'Non-production' in the free Development tier, so there is a free way to run a script that the page never points to.",
+        "캠운다 RPA 페이지는 'Talk to sales'와 'Try free' 버튼이 먼저이고, 기존 봇 오케스트레이션·단일 감사 추적 같은 서사로 설득한다. 가격표는 RPA를 무료 Development 티어에서 'Non-production'으로 허용하지만, 페이지는 그 무료 실행 경로를 안내하지 않는다."
+      ],
+      "hypothesis": [
+        "A 'Run your first RPA script' CTA (Desktop Modeler plus RPA worker quickstart) next to 'Talk to sales' will raise RPA page to trial conversion without lowering sales-lead quality.",
+        "'Talk to sales' 옆에 'Run your first RPA script' CTA(Desktop Modeler와 RPA 워커 퀵스타트)를 두면 영업 리드 품질을 떨어뜨리지 않으면서 RPA 페이지의 트라이얼 전환이 오른다."
+      ],
+      "test": [
+        "A/B on the RPA landing page for 5 weeks, 50/50 page traffic. Control: current CTAs. Variant: primary CTA 'Run your first script' with 'Talk to sales' secondary. Measure trial_started and rpa_script_run within 7 days.",
+        "RPA 랜딩 페이지에서 5주간 트래픽 50/50 A/B. 대조군은 현재 CTA, 실험군은 주 CTA를 'Run your first script'로 하고 'Talk to sales'를 보조로 둔다. trial_started와 7일 내 rpa_script_run을 측정."
+      ],
+      "kpi": [
+        "RPA page to trial_started rate; rpa_script_run within 7 days",
+        "RPA 페이지에서 trial_started 전환율, 7일 내 rpa_script_run"
+      ],
+      "guardrail": [
+        "Sales-qualified demo requests per 1,000 visits do not drop by more than 10%.",
+        "방문 1,000회당 영업 검증 데모 신청이 10% 넘게 줄지 않아야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "rpa-sales-gate"
+        ],
+        "reviewTopics": [
+          "onboarding"
+        ],
+        "pages": [],
+        "keywords": 2,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Say on the pricing page what the 30-day trial includes for IDP and RPA",
+        "가격 페이지에서 30일 트라이얼에 IDP·RPA가 포함되는지 명시하기"
+      ],
+      "body": [
+        "The pricing FAQ says the trial gives 'a 30-day trial of full process execution, plus free, unlimited modeling', and the feature table shows IDP only for Production and Cloud. A buyer cannot tell from the page whether IDP or RPA templates can be evaluated in the trial, and G2's pricing summary notes the free-to-enterprise gap is steep with no mid-tier.",
+        "가격 FAQ는 트라이얼을 'a 30-day trial of full process execution, plus free, unlimited modeling'이라고 설명하고, 기능 표는 IDP를 Production·Cloud에만 표시한다. 구매자는 이 페이지에서 트라이얼로 IDP·RPA 템플릿을 평가할 수 있는지 알 수 없다. G2 가격 요약도 무료와 엔터프라이즈 사이 간극이 크고 중간 티어가 없다고 짚는다."
+      ],
+      "hypothesis": [
+        "Making the trial's IDP and RPA scope explicit will lift pricing-page trial signups and cut pre-sales questions about what can be evaluated.",
+        "트라이얼의 IDP·RPA 범위를 명시하면 가격 페이지의 트라이얼 가입이 늘고 무엇을 평가할 수 있는지 묻는 판매 전 질문이 줄어든다."
+      ],
+      "test": [
+        "A/B on /pricing/ for 4 weeks. Control: current FAQ. Variant: a 'What's in the 30-day trial' row naming IDP and RPA scope with a link to the docs. Measure pricing to trial_started rate and share of sales enquiries tagged pricing/IDP scope.",
+        "/pricing/에서 4주간 A/B. 대조군은 현재 FAQ, 실험군은 IDP·RPA 범위를 적고 문서로 링크하는 'What's in the 30-day trial' 행을 추가. 가격 페이지에서 trial_started 전환율과 'pricing/IDP scope' 태그 영업 문의 비중을 측정."
+      ],
+      "kpi": [
+        "Pricing page to trial_started rate; share of pricing/IDP-scope sales enquiries",
+        "가격 페이지에서 trial_started 전환율, pricing/IDP scope 영업 문의 비중"
+      ],
+      "guardrail": [
+        "No increase in trial accounts that bounce before creating anything; sales team agrees the wording fits the enterprise motion.",
+        "무엇도 만들기 전에 이탈하는 트라이얼 계정이 늘지 않아야 하고, 영업팀이 문구가 엔터프라이즈 영업 방식에 맞는다고 동의해야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-trial-scope"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "camunda"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing & licensing",
+        "가격·라이선스"
+      ],
+      "color": "#b45309",
+      "match": "pricing|price|cost|licen[cs]e|quote|free tier|trial"
+    },
+    {
+      "id": "idp",
+      "name": [
+        "Intelligent document processing",
+        "지능형 문서 처리"
+      ],
+      "color": "#2563eb",
+      "match": "intelligent document|document processing|\\bidp\\b|extraction|classif|invoice|ocr"
+    },
+    {
+      "id": "rpa",
+      "name": [
+        "RPA & legacy automation",
+        "RPA·레거시 자동화"
+      ],
+      "color": "#7c3aed",
+      "match": "\\brpa\\b|robot framework|robotic|legacy|screen scrap|rpa worker"
+    },
+    {
+      "id": "agents",
+      "name": [
+        "Agentic orchestration & AI agents",
+        "에이전틱 오케스트레이션·AI 에이전트"
+      ],
+      "color": "#0e7490",
+      "match": "agentic|ai agent|\\bagent\\b|\\bllm\\b|workflow automation|\\bbpmn\\b|orchestrat"
+    },
+    {
+      "id": "competitors",
+      "name": [
+        "Alternatives & competitors",
+        "대안·경쟁사"
+      ],
+      "color": "#be123c",
+      "match": "alternative|\\bvs\\b|versus|competitor|uipath|abbyy|appian|pega|outsystems|power automate|n8n|make\\.com|temporal"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#64748b",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "pricing",
+    "idp",
+    "rpa",
+    "agents",
+    "competitors",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & licensing",
+      "가격·라이선스"
+    ],
+    "support": [
+      "Support & documentation",
+      "지원·문서"
+    ],
+    "reliability": [
+      "Reliability & scale",
+      "안정성·확장성"
+    ],
+    "onboarding": [
+      "Learning curve & onboarding",
+      "학습 곡선·온보딩"
+    ],
+    "value": [
+      "Value & capabilities",
+      "가치·기능"
+    ],
+    "trust": [
+      "Trust & transparency",
+      "신뢰·투명성"
+    ],
+    "eligibility": [
+      "Fit & eligibility",
+      "적합성·자격"
+    ],
+    "other": [
+      "Migration & other",
+      "마이그레이션·기타"
+    ]
+  }
+}

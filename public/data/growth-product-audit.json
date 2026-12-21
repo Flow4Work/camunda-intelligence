@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-21",
+  "source": "https://camunda.com",
+  "sourceRead": "2026-12-21T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 100000,
+  "perkOpens": 750,
+  "registeredUsers": 100000,
+  "livePerks": 99.9,
+  "monthlyVisitors": 151309,
+  "monthlyOpens": 0,
+  "catalogueCount": 9,
+  "top": [
+    [
+      "camunda",
+      28110
+    ],
+    [
+      "camunda modeler",
+      6400
+    ],
+    [
+      "camuda",
+      990
+    ],
+    [
+      "camunda login",
+      890
+    ],
+    [
+      "camunda grupo notacao",
+      360
+    ]
+  ],
+  "issues": [
+    {
+      "id": "pricing-no-list-price",
+      "severity": "high",
+      "url": "https://camunda.com/pricing/",
+      "title": "Pricing page shows no list prices, only 'Talk to sales'",
+      "titleKo": "가격 페이지에 공개 가격이 없고 'Talk to sales'만 노출",
+      "reproduce": "Open https://camunda.com/pricing/ and read the three plan cards (Self-Managed Development, Self-Managed Production, Camunda SaaS) plus the FAQ.",
+      "reproduceKo": "https://camunda.com/pricing/ 를 열고 세 개 플랜 카드(Self-Managed Development, Self-Managed Production, Camunda SaaS)와 FAQ를 확인한다.",
+      "observed": "Only Self-Managed Development shows a price ('Free — build and test on your own machine'). Production and Camunda SaaS each show 'Talk to sales' (4 'Talk to sales' links on the page) and there are zero currency figures, no plan names beyond Development/Production/SaaS, and no usage allowances (instances, users, environments). For comparison, Temporal's pricing page lists 'Starting at $50 per million actions' and UiPath's 'Starting at $25 per month'.",
+      "observedKo": "Self-Managed Development만 'Free — build and test on your own machine'로 무료다. Production과 Camunda SaaS는 모두 'Talk to sales'(페이지 내 링크 4개)이고 통화 금액이 0개이며, Development/Production/SaaS 외의 플랜명이나 인스턴스·사용자·환경 수 같은 사용 한도도 없다. 비교하면 Temporal 가격 페이지는 'Starting at $50 per million actions', UiPath는 'Starting at $25 per month'를 공개한다.",
+      "impact": "Buyers who self-qualify on budget cannot estimate cost without entering a sales conversation, and may bounce to competitors that publish entry prices.",
+      "impactKo": "예산을 스스로 가늠하려는 구매자는 영업 상담 없이 비용을 추정할 수 없고, 진입 가격을 공개한 경쟁사로 이탈할 수 있다.",
+      "recommendation": "Publish a starting price or typical entry range / usage-based calculator, and link each tier to a pricing guide; keep 'Talk to sales' for Enterprise only.",
+      "recommendationKo": "시작 가격이나 대표 진입 구간, 사용량 기반 견적 계산기를 공개하고 각 플랜에서 가격 안내로 연결한다. 'Talk to sales'는 Enterprise에만 남긴다.",
+      "screenshot": null
+    },
+    {
+      "id": "nav-no-pricing-link",
+      "severity": "medium",
+      "url": "https://camunda.com/",
+      "title": "The homepage does not link to the pricing page",
+      "titleKo": "홈페이지에서 가격 페이지로 가는 링크가 없다",
+      "reproduce": "Load https://camunda.com/ and run [...document.querySelectorAll('a')].filter(a => /pricing/i.test(a.href)) in the console; also scan the header (The Pivot / The Platform / The Proof / Search / Contact us / Developers) and the footer.",
+      "reproduceKo": "https://camunda.com/ 를 연 뒤 콘솔에서 [...document.querySelectorAll('a')].filter(a => /pricing/i.test(a.href)) 를 실행하고, 헤더(The Pivot / The Platform / The Proof / Search / Contact us / Developers)와 푸터도 확인한다.",
+      "observed": "The filter returned 0 links. The header has no Pricing item, and the footer sections (The Pivot, The Platform, The Proof, Developers, Learn, Partners, Company) contain no Pricing link either, so the pricing page is reachable only by URL or search.",
+      "observedKo": "필터 결과 링크가 0개였다. 헤더에 Pricing 항목이 없고 푸터 섹션(The Pivot, The Platform, The Proof, Developers, Learn, Partners, Company)에도 Pricing 링크가 없어, 가격 페이지는 URL 직접 입력이나 검색으로만 도달할 수 있다.",
+      "impact": "A buyer looking for price cannot find the pricing page from the main navigation, which weakens the page's value and pushes visitors to sales or to competitors.",
+      "impactKo": "가격을 찾는 구매자가 주 내비게이션에서 가격 페이지를 찾지 못해, 가격 페이지의 효용이 떨어지고 방문자가 영업 상담이나 경쟁사로 흘러가게 된다.",
+      "recommendation": "Add 'Pricing' to the primary navigation and to the footer.",
+      "recommendationKo": "주 내비게이션과 푸터에 'Pricing' 항목을 추가한다.",
+      "screenshot": null
+    },
+    {
+      "id": "try-free-cta-to-docs",
+      "severity": "medium",
+      "url": "https://camunda.com/",
+      "title": "'Try for free' CTAs lead to a developer docs page, not signup",
+      "titleKo": "'Try for free' CTA가 회원가입이 아닌 개발자 문서 페이지로 연결",
+      "reproduce": "On https://camunda.com/ or https://camunda.com/pricing/, click the header 'Try for free' (the footer 'Try it free' behaves the same).",
+      "reproduceKo": "https://camunda.com/ 또는 https://camunda.com/pricing/ 에서 헤더의 'Try for free'(푸터의 'Try it free'도 동일)를 클릭한다.",
+      "observed": "All three 'Try…' links in the homepage DOM point to https://docs.camunda.io/build-with-camunda/ (Camunda 8 Docs 'Build with Camunda'), which asks the visitor to run 'npm install -g @camunda8/cli' or 'Create free account'. By contrast, the pricing page's 'Start a 30-day free trial' goes to https://accounts.camunda.io/signup.",
+      "observedKo": "홈페이지 DOM의 'Try…' 링크 3개가 모두 https://docs.camunda.io/build-with-camunda/(Camunda 8 Docs 'Build with Camunda')로 가며, 이 페이지는 'npm install -g @camunda8/cli' 실행이나 'Create free account'를 안내한다. 반면 가격 페이지의 'Start a 30-day free trial'은 https://accounts.camunda.io/signup 으로 연결된다.",
+      "impact": "A business visitor expecting a signup or trial form lands on developer documentation with CLI commands, adding a step before signup and likely losing trial conversions.",
+      "impactKo": "가입·체험 신청 폼을 기대한 비즈니스 방문자가 CLI 명령이 있는 개발자 문서에 도착해 가입 전 단계가 하나 늘고, 체험 전환율이 떨어질 수 있다.",
+      "recommendation": "Point the header 'Try for free' to https://accounts.camunda.io/signup and keep the docs path as a secondary link under 'Developers'.",
+      "recommendationKo": "헤더의 'Try for free'를 https://accounts.camunda.io/signup 로 연결하고, 문서 경로는 'Developers' 아래 보조 링크로 둔다.",
+      "screenshot": null
+    },
+    {
+      "id": "compare-matrix-collapsed",
+      "severity": "medium",
+      "url": "https://camunda.com/pricing/",
+      "title": "Feature comparison opens with 9 of 10 groups collapsed and an unexplained 'Non-production' label",
+      "titleKo": "기능 비교표가 10개 중 9개 그룹이 접힌 채로 열리고 'Non-production' 표기에 설명이 없다",
+      "reproduce": "Open https://camunda.com/pricing/ and scroll to 'Compare Features'. Count the open groups on load and expand each accordion.",
+      "reproduceKo": "https://camunda.com/pricing/ 를 열고 'Compare Features' 섹션으로 스크롤한다. 첫 로딩 시 펼쳐진 그룹을 세고, 각 아코디언을 펼쳐 본다.",
+      "observed": "Only the first group 'Design — Desktop Modeler' is expanded; the other nine (Design — Web Modeler, Management, Execution (Zeebe Engine and Decision Engine), Integrations and automation, Operations (Operate), Human tasks (Tasklist), Reporting and analytics (Optimize), Security and governance, Support, training and services) render as collapsed grey accordion bars. In the expanded rows many cells read 'Non-production' with no legend, and the table shows no usage limits (instances, users, environments).",
+      "observedKo": "첫 그룹 'Design — Desktop Modeler'만 펼쳐져 있고, 나머지 9개(Design — Web Modeler, Management, Execution (Zeebe Engine and Decision Engine), Integrations and automation, Operations (Operate), Human tasks (Tasklist), Reporting and analytics (Optimize), Security and governance, Support, training and services)는 접힌 회색 아코디언 막대로만 보인다. 펼친 행의 여러 셀에는 범례 없는 'Non-production'이 적혀 있고, 표에는 사용 한도(인스턴스·사용자·환경)가 없다.",
+      "impact": "Buyers comparing tiers have to click through nine accordions; the undefined 'Non-production' wording creates doubt, and the missing limits leave the table incomplete for a purchase decision.",
+      "impactKo": "플랜을 비교하려는 구매자가 아코디언 9개를 일일이 클릭해야 하고, 뜻이 설명되지 않은 'Non-production' 표기가 혼란을 주며, 사용 한도가 빠져 구매 판단에 필요한 정보가 부족하다.",
+      "recommendation": "Open the key comparison groups by default (Execution, Security, Support), add a legend for 'Non-production' plus the actual limits, and list limits (instances, users, environments) per tier.",
+      "recommendationKo": "핵심 비교 그룹(Execution, Security, Support)을 기본으로 펼치고, 'Non-production'의 범례와 실제 한도를 추가하며, 플랜별 한도(인스턴스·사용자·환경)를 표에 적는다.",
+      "screenshot": null
+    },
+    {
+      "id": "hero-stats-unattributed",
+      "severity": "medium",
+      "url": "https://camunda.com/",
+      "title": "Homepage hero statistics have no source, customer or footnote",
+      "titleKo": "홈페이지 히어로 통계에 출처·고객명·각주가 없다",
+      "reproduce": "Open https://camunda.com/ and look at the statistics strip directly under the hero CTAs ('Get a demo').",
+      "reproduceKo": "https://camunda.com/ 를 열고 히어로 CTA('Get a demo') 바로 아래의 통계 줄을 확인한다.",
+      "observed": "The strip reads '12/15 leading global banks', '30x ROI on tech spend', '93% reduction in cycle time', '12x faster time to market'. No footnote, source link, customer name or sample is attached in that HTML block. The brand boilerplate on https://camunda.com/brand/ instead says '9 of top 10 US banks'.",
+      "observedKo": "통계 줄에는 '12/15 leading global banks', '30x ROI on tech spend', '93% reduction in cycle time', '12x faster time to market'가 그대로 표시된다. 해당 HTML 블록에는 각주·출처 링크·고객명·표본 설명이 없다. 반면 https://camunda.com/brand/ 의 브랜드 소개문은 '9 of top 10 US banks'라고 다르게 표현한다.",
+      "impact": "Unattributed metrics weaken credibility with skeptical enterprise buyers; '12/15' is ambiguous (12 of 15 who?) and the bank claim conflicts with the 9-of-top-10 framing on the brand page.",
+      "impactKo": "출처 없는 수치는 신중한 엔터프라이즈 구매자의 신뢰를 떨어뜨린다. '12/15'는 무엇을 15개 중 12개로 센 것인지 모호하고, 은행 관련 수치는 브랜드 페이지의 '9 of top 10 US banks' 표현과 어긋난다.",
+      "recommendation": "Add a source or footnote and link each number to a case study (e.g. Goldman Sachs, BNY Mellon), and align the bank statistic to '9 of top 10 US banks'.",
+      "recommendationKo": "출처 또는 각주를 붙이고 각 수치를 고객 사례(Goldman Sachs, BNY Mellon 등)로 연결하며, 은행 통계는 '9 of top 10 US banks'로 통일한다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "developers",
+      "labelKo": "개발자 커뮤니티",
+      "display": "100,000+",
+      "value": 100000,
+      "sourceUrl": "https://camunda.com/about/",
+      "quote": "Camunda is supported by a global developer community of more than 100,000 developers who connect through meetups, events, and the online forum."
+    },
+    {
+      "label": "customers",
+      "labelKo": "고객사",
+      "display": "750+",
+      "value": 750,
+      "sourceUrl": "https://camunda.com/platform/",
+      "quote": "Trusted by 750+ enterprises"
+    },
+    {
+      "label": "uptimeSla",
+      "labelKo": "업타임 SLA",
+      "display": "99.9%",
+      "value": 99.9,
+      "sourceUrl": "https://camunda.com/platform/",
+      "quote": "SaaS Advanced clusters carry a 99.9% uptime guarantee."
+    },
+    {
+      "label": "usBanks",
+      "labelKo": "미국 상위 은행",
+      "display": "9 of top 10 US banks",
+      "value": 9,
+      "sourceUrl": "https://camunda.com/brand/",
+      "quote": "Trusted by over 750 organizations worldwide, including 9 of top 10 US banks"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "developers",
+    "registeredUsersKo": "개발자 커뮤니티",
+    "perkOpensEn": "customers",
+    "perkOpensKo": "고객사",
+    "livePerksEn": "uptimeSla",
+    "livePerksKo": "업타임 SLA",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://jobs.ashbyhq.com/camunda/63db73cf-9301-446a-8784-ace6dd30c1bf",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "trial_started",
+      "User starts a Camunda 8 trial from an IDP or RPA page, docs page or in-product entry",
+      "server",
+      "locale,utm_source,entry_page"
+    ],
+    [
+      "idp_project_created",
+      "User creates an IDP project",
+      "server",
+      "workspace_id,document_type"
+    ],
+    [
+      "idp_template_created",
+      "User saves a new extraction or classification template in Camunda Hub",
+      "server",
+      "template_type,document_type,model"
+    ],
+    [
+      "idp_template_published",
+      "User publishes a template so a process can use it",
+      "server",
+      "template_id,model,extraction_fields"
+    ],
+    [
+      "idp_extraction_run",
+      "A process IDP task runs an extraction against a document",
+      "server",
+      "document_type,model,validation_status,latency_ms"
+    ],
+    [
+      "idp_field_corrected",
+      "A reviewer edits an extracted field during human review",
+      "client",
+      "field_name,model,template_id"
+    ],
+    [
+      "rpa_script_run",
+      "An RPA script executes on the RPA worker",
+      "server",
+      "script_id,status,duration_ms"
+    ],
+    [
+      "rpa_incident_opened",
+      "A customer incident is opened for an IDP or RPA process",
+      "server",
+      "component,severity,source"
+    ],
+    [
+      "demo_video_played",
+      "Prototype or demo video embed starts playback",
+      "client",
+      "video_id,placement,locale"
+    ],
+    [
+      "docs_idp_viewed",
+      "IDP or RPA documentation page is viewed",
+      "client",
+      "page,locale,referrer"
+    ],
+    [
+      "design_partner_review_done",
+      "Monthly design partner review session is completed and logged",
+      "server",
+      "account_id,month"
+    ],
+    [
+      "idp_feedback_submitted",
+      "User submits in-product or forum feedback about IDP or RPA",
+      "client",
+      "topic,source,severity"
+    ]
+  ]
+}
