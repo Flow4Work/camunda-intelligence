@@ -1,28 +1,153 @@
 {
   "reviews": [
     {
-      "id": "g2-camunda-8820561",
+      "id": "st-d38b4a0d2565",
       "companyId": "camunda",
       "company": "Camunda",
-      "platform": "G2",
-      "rating": 5,
-      "date": "2026-11-26",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "One of the best and top-rated orchestration platforms in the industry",
+      "title": "Log flood while Elasticsearch or OpenSearch is red: archiver and search client log every failure at WARN with a stack trace",
       "titleI18n": [
-        "One of the best and top-rated orchestration platforms in the industry",
-        "업계 최고 수준의 오케스트레이션 플랫폼 중 하나"
+        "Log flood while Elasticsearch or OpenSearch is red: archiver and search client log every failure at WARN with a stack trace",
+        "Elasticsearch·OpenSearch가 red 상태일 때 로그 폭주: 실패할 때마다 전체 스택트레이스를 WARN으로 남김"
       ],
       "summary": [
-        "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
-        "컨설턴트는 Camunda 8의 간편해진 온보딩과 AI 대응 아키텍처를 높이 평가하면서도 하위 호환성 문제, AWS·Azure·OpenShift 전반의 인프라 업그레이드 지원 부족, 지원 SLA 개선 여지를 지적했다."
+        "While Elasticsearch or OpenSearch is red, two places log each failure at WARN with the full stack trace, without a rate limit.",
+        "Elasticsearch나 OpenSearch가 red 상태인 동안 두 곳에서 실패할 때마다 전체 스택트레이스와 함께 WARN 로그를, 속도 제한 없이 남긴다."
       ],
-      "text": "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
+      "text": "While Elasticsearch or OpenSearch is red, two places log each failure at WARN with the full stack trace, without a rate limit.",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/camunda/issues/74539",
+      "listingUrl": "https://github.com/camunda/camunda/issues/74539",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-b5718aeab193",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "RDBMS: cursor pagination with a descending sort drops items that have no value in the sort field",
+      "titleI18n": [
+        "RDBMS: cursor pagination with a descending sort drops items that have no value in the sort field",
+        "RDBMS: 내림차순 정렬 커서 페이지네이션에서 정렬 필드가 비어 있는 항목이 누락됨"
+      ],
+      "summary": [
+        "On RDBMS, a search sorted `DESC` by a nullable field and paged with `page.after` never returns the items without a value",
+        "RDBMS에서 nullable 필드를 기준으로 DESC 정렬한 검색을 page.after로 페이징하면, 정렬 필드에 값이 없는 항목은 아예 반환되지 않는다."
+      ],
+      "text": "On RDBMS, a search sorted `DESC` by a nullable field and paged with `page.after` never returns the items without a value",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/camunda/issues/74512",
+      "listingUrl": "https://github.com/camunda/camunda/issues/74512",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-84990bcf44b2",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Engine processes job activation commands whose request has already timed out",
+      "titleI18n": [
+        "Engine processes job activation commands whose request has already timed out",
+        "요청이 이미 타임아웃된 잡 액티베이션 명령도 엔진이 계속 처리함"
+      ],
+      "summary": [
+        "A command carries no deadline. Once the gateway has sent it, the broker writes it to the log and the engine processes it, whether or not the client is still waiting for the answer.",
+        "명령에는 데드라인이 없다. 게이트웨이가 한 번 보내면 브로커가 로그에 기록하고, 클라이언트가 아직 응답을 기다리는지와 무관하게 엔진이 그대로 처리한다."
+      ],
+      "text": "A command carries no deadline. Once the gateway has sent it, the broker writes it to the log and the engine processes it, whether or not the client is still waiting for the answer.",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/camunda/issues/74495",
+      "listingUrl": "https://github.com/camunda/camunda/issues/74495",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-d369f36b35d8",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Oversized RocksDB Bloom filters cause block cache thrashing and severe point lookup latency",
+      "titleI18n": [
+        "Oversized RocksDB Bloom filters cause block cache thrashing and severe point lookup latency",
+        "비대해진 RocksDB 블룸 필터가 블록 캐시 스래싱과 심각한 포인트 조회 지연을 유발"
+      ],
+      "summary": [
+        "Zeebe splits the RocksDB block cache into 256 shards regardless of the memory budget. When an SST file's Bloom filter exceeds the capacity of a single shard, RocksDB can repeatedly reload it on point lookups even if the cache has plenty of free space.",
+        "Zeebe는 메모리 예산과 무관하게 RocksDB 블록 캐시를 256개 샤드로 나눈다. SST 파일의 블룸 필터가 샤드 하나의 용량을 넘으면, 캐시에 여유가 있어도 포인트 조회 때마다 이를 반복해서 다시 불러온다."
+      ],
+      "text": "Zeebe splits the RocksDB block cache into 256 shards regardless of the memory budget. When an SST file's Bloom filter exceeds the capacity of a single shard, RocksDB can repeatedly reload it on point lookups even if the cache has plenty of free space.",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/camunda/issues/74492",
+      "listingUrl": "https://github.com/camunda/camunda/issues/74492",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-bac392ec96bf",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "embeddings-vector-database: Azure Cosmos DB NoSQL embed stalls on SaaS 8.8",
+      "titleI18n": [
+        "embeddings-vector-database: Azure Cosmos DB NoSQL embed stalls on SaaS 8.8",
+        "embeddings-vector-database: SaaS 8.8에서 Azure Cosmos DB NoSQL 임베드 작업이 멈춤"
+      ],
+      "summary": [
+        "On Camunda 8.8 Software as a Service (SaaS), the `embeddings-vector-database` connector stalls indefinitely during `embedDocumentOperation` when it writes to `azureCosmosDbNoSqlStore` with `openAiModelProvider`. The job stays `ACTIVE` with no Operate incidents.",
+        "Camunda 8.8 SaaS에서 embeddings-vector-database 커넥터가 openAiModelProvider로 azureCosmosDbNoSqlStore에 쓰는 embedDocumentOperation 단계에서 무한정 멈춘다. 잡은 ACTIVE로 남고 Operate 인시던트도 생기지 않는다."
+      ],
+      "text": "On Camunda 8.8 Software as a Service (SaaS), the `embeddings-vector-database` connector stalls indefinitely during `embedDocumentOperation` when it writes to `azureCosmosDbNoSqlStore` with `openAiModelProvider`. The job stays `ACTIVE` with no Operate incidents.",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/connectors/issues/11630",
+      "listingUrl": "https://github.com/camunda/connectors/issues/11630",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "capterra-prasanna-20261206",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "Capterra",
+      "rating": 4,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A solid choice for workflow automation with strong flexibility",
+      "titleI18n": [
+        "A solid choice for workflow automation with strong flexibility",
+        "유연성이 뛰어난 워크플로 자동화의 든든한 선택"
+      ],
+      "summary": [
+        "A trial user praises BPMN visual modeling, flexibility and a helpful community knowledge base, but says the learning curve gets steep beyond basic workflows and advanced features need technical expertise.",
+        "체험 사용자는 BPMN 시각 모델링과 유연성, 커뮤니티 지식베이스를 칭찬하면서도 기본 워크플로를 넘어서면 학습 곡선이 가파르고 고급 기능에는 기술 전문성이 필요하다고 했다."
+      ],
+      "text": "A trial user praises BPMN visual modeling, flexibility and a helpful community knowledge base, but says the learning curve gets steep beyond basic workflows and advanced features need technical expertise.",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
+      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
       "collectedAt": "2026-12-21"
     },
     {
@@ -51,106 +176,6 @@
       "collectedAt": "2026-12-21"
     },
     {
-      "id": "g2-camunda-13762099",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 5,
-      "date": "2026-10-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
-      "titleI18n": [
-        "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
-        "Camunda 8: 복잡한 엔터프라이즈 프로세스를 위한 현대적·클라우드 네이티브 오케스트레이션"
-      ],
-      "summary": [
-        "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
-        "대출 시스템 관리자는 Camunda 8을 BPMN·Zeebe 기반의 성숙한 크로스 시스템 오케스트레이션 플랫폼으로 평가하면서도, Camunda 7에서의 마이그레이션에는 계획과 Kubernetes·DevOps 역량이 필요하다고 말했다."
-      ],
-      "text": "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8680285",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 5,
-      "date": "2026-11-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda for Business Process Modelling",
-      "titleI18n": [
-        "Camunda for Business Process Modelling",
-        "비즈니스 프로세스 모델링을 위한 Camunda"
-      ],
-      "summary": [
-        "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
-        "아키텍트는 Zeebe 기반 Camunda 8로 전환 후 높은 부하에서도 일관된 성능을 얻었다고 하면서, 네이티브 리전 간 복제가 없어 리전 장애 시 오케스트레이션 요청이 멈출 수 있다고 지적했다."
-      ],
-      "text": "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-12950900",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 5,
-      "date": "2026-06-11",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "From Automation to Business Value",
-      "titleI18n": [
-        "From Automation to Business Value",
-        "자동화에서 비즈니스 가치로"
-      ],
-      "summary": [
-        "A PM values Camunda's ability to orchestrate people, systems and AI in one governed process, but says new customers need significant expertise and wants more adoption, process-intelligence and AI-governance capabilities.",
-        "PM은 사람·시스템·AI를 하나의 거버넌스 프로세스로 오케스트레이션하는 역량을 높이 평가하면서도, 신규 고객에게 상당한 전문성이 필요하며 도입·프로세스 인텔리전스·AI 거버넌스 기능이 더 필요하다고 말했다."
-      ],
-      "text": "A PM values Camunda's ability to orchestrate people, systems and AI in one governed process, but says new customers need significant expertise and wants more adoption, process-intelligence and AI-governance capabilities.",
-      "topic": "value",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-12950900",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-12950900",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8584743",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2026-11-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Using Camunda for back office, enterprise approval workflow processes",
-      "titleI18n": [
-        "Using Camunda for back office, enterprise approval workflow processes",
-        "백오피스·기업 승인 워크플로 프로세스에 Camunda 활용"
-      ],
-      "summary": [
-        "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
-        "리뷰어는 Camunda 8의 공유 서버 아키텍처가 워크플로 관리를 중앙화해 준다고 평가했지만, Camunda 7 임베디드 컴포넌트와 BPMN 파일을 자동 변환하고 데이터베이스를 이전하는 도구가 더 필요하다고 했다."
-      ],
-      "text": "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
-      "collectedAt": "2026-12-21"
-    },
-    {
       "id": "g2-camunda-8313422",
       "companyId": "camunda",
       "company": "Camunda",
@@ -176,28 +201,28 @@
       "collectedAt": "2026-12-21"
     },
     {
-      "id": "g2-camunda-8446169",
+      "id": "g2-camunda-8820561",
       "companyId": "camunda",
       "company": "Camunda",
       "platform": "G2",
       "rating": 5,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Rules Engine Simplification",
+      "title": "One of the best and top-rated orchestration platforms in the industry",
       "titleI18n": [
-        "Rules Engine Simplification",
-        "룰 엔진 단순화"
+        "One of the best and top-rated orchestration platforms in the industry",
+        "업계 최고 수준의 오케스트레이션 플랫폼 중 하나"
       ],
       "summary": [
-        "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
-        "선임 소프트웨어 엔지니어는 업무에서는 유사한 내장 제품을 쓰면서도 개인 프로젝트에는 오픈소스 Camunda를 계속 쓰며, 커뮤니티 지원과 문서가 더 개선되길 바랐다."
+        "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
+        "컨설턴트는 Camunda 8의 간편해진 온보딩과 AI 대응 아키텍처를 높이 평가하면서도 하위 호환성 문제, AWS·Azure·OpenShift 전반의 인프라 업그레이드 지원 부족, 지원 SLA 개선 여지를 지적했다."
       ],
-      "text": "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
+      "text": "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
       "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
+      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
       "collectedAt": "2026-12-21"
     },
     {
@@ -226,6 +251,81 @@
       "collectedAt": "2026-12-21"
     },
     {
+      "id": "g2-camunda-8680285",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Camunda for Business Process Modelling",
+      "titleI18n": [
+        "Camunda for Business Process Modelling",
+        "비즈니스 프로세스 모델링을 위한 Camunda"
+      ],
+      "summary": [
+        "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
+        "아키텍트는 Zeebe 기반 Camunda 8로 전환 후 높은 부하에서도 일관된 성능을 얻었다고 하면서, 네이티브 리전 간 복제가 없어 리전 장애 시 오케스트레이션 요청이 멈출 수 있다고 지적했다."
+      ],
+      "text": "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
+      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-camunda-8584743",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Using Camunda for back office, enterprise approval workflow processes",
+      "titleI18n": [
+        "Using Camunda for back office, enterprise approval workflow processes",
+        "백오피스·기업 승인 워크플로 프로세스에 Camunda 활용"
+      ],
+      "summary": [
+        "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
+        "리뷰어는 Camunda 8의 공유 서버 아키텍처가 워크플로 관리를 중앙화해 준다고 평가했지만, Camunda 7 임베디드 컴포넌트와 BPMN 파일을 자동 변환하고 데이터베이스를 이전하는 도구가 더 필요하다고 했다."
+      ],
+      "text": "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
+      "topic": "other",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
+      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-camunda-8446169",
+      "companyId": "camunda",
+      "company": "Camunda",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Rules Engine Simplification",
+      "titleI18n": [
+        "Rules Engine Simplification",
+        "룰 엔진 단순화"
+      ],
+      "summary": [
+        "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
+        "선임 소프트웨어 엔지니어는 업무에서는 유사한 내장 제품을 쓰면서도 개인 프로젝트에는 오픈소스 Camunda를 계속 쓰며, 커뮤니티 지원과 문서가 더 개선되길 바랐다."
+      ],
+      "text": "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
+      "topic": "support",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
+      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
+      "collectedAt": "2026-12-21"
+    },
+    {
       "id": "g2-camunda-5262989",
       "companyId": "camunda",
       "company": "Camunda",
@@ -251,703 +351,28 @@
       "collectedAt": "2026-12-21"
     },
     {
-      "id": "g2-camunda-9926427",
+      "id": "g2-camunda-13762099",
       "companyId": "camunda",
       "company": "Camunda",
       "platform": "G2",
-      "rating": 2,
-      "date": "2025-08-19",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Powerful but not easy to use",
-      "titleI18n": [
-        "Powerful but not easy to use",
-        "강력하지만 쓰기 쉽지 않음"
-      ],
-      "summary": [
-        "A founder appreciates the huge number of integrations but says it took about a week to understand the basics of Camunda.",
-        "창업자는 방대한 통합 기능을 높이 평가하면서도 Camunda의 기본을 이해하는 데 일주일가량 걸렸다고 말했다."
-      ],
-      "text": "A founder appreciates the huge number of integrations but says it took about a week to understand the basics of Camunda.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-9926427",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-9926427",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11588537",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2025-08-24",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "I have not used Camunda personally, but my rating is based on general industry.",
-      "titleI18n": [
-        "I have not used Camunda personally, but my rating is based on general industry.",
-        "직접 써 보진 않았고 업계 전반을 바탕으로 평가함"
-      ],
-      "summary": [
-        "A BI analyst who says they have not personally used Camunda rates it low, citing complex initial setup, documentation that could be more beginner-friendly and extra effort for legacy integration.",
-        "Camunda를 직접 써 보지 않았다는 BI 분석가는 복잡한 초기 설정, 초보자에게 불친절한 문서, 레거시 통합의 추가 공수를 이유로 낮은 점수를 줬다."
-      ],
-      "text": "A BI analyst who says they have not personally used Camunda rates it low, citing complex initial setup, documentation that could be more beginner-friendly and extra effort for legacy integration.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11588537",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11588537",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8256502",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2023-06-26",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Powerful and flexible tool but require some effort to learn",
-      "titleI18n": [
-        "Powerful and flexible tool but require some effort to learn",
-        "강력하고 유연하지만 배움의 노력이 필요한 도구"
-      ],
-      "summary": [
-        "An investment-banking user likes the BPMN/DMN modeler but says it takes a lot of effort to learn, lacks good cloud integration and has thin documentation for distributed deployments.",
-        "투자은행 사용자는 BPMN·DMN 모델러를 좋아하지만 배우는 데 많은 노력이 들고, 클라우드 통합이 부족하며 분산 배포 관련 문서가 빈약하다고 말했다."
-      ],
-      "text": "An investment-banking user likes the BPMN/DMN modeler but says it takes a lot of effort to learn, lacks good cloud integration and has thin documentation for distributed deployments.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8256502",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8256502",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11779481",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2025-10-07",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Good orchestration software",
-      "titleI18n": [
-        "Good orchestration software",
-        "괜찮은 오케스트레이션 소프트웨어"
-      ],
-      "summary": [
-        "A reviewer calls it good orchestration software but says upgrading is expensive and cumbersome.",
-        "리뷰어는 오케스트레이션 소프트웨어로는 괜찮지만 업그레이드가 비싸고 번거롭다고 평가했다."
-      ],
-      "text": "A reviewer calls it good orchestration software but says upgrading is expensive and cumbersome.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11779481",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11779481",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-4790063",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2022-02-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "My 2 year with camunda bpm",
-      "titleI18n": [
-        "My 2 year with camunda bpm",
-        "Camunda BPM을 2년간 써 본 경험"
-      ],
-      "summary": [
-        "A two-year user liked the descriptive logs, custom process design and easy integration with SSIS, CRM and Swagger, but found it sometimes slow and weaker with other API environments.",
-        "2년간 사용한 리뷰어는 상세한 로그, 맞춤 프로세스 설계, SSIS·CRM·Swagger와의 손쉬운 통합을 좋아했지만 가끔 느리고 다른 API 개발 환경에서는 아쉬웠다고 했다."
-      ],
-      "text": "A two-year user liked the descriptive logs, custom process design and easy integration with SSIS, CRM and Swagger, but found it sometimes slow and weaker with other API environments.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-4790063",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-4790063",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-4829340",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2021-06-28",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda user experience",
-      "titleI18n": [
-        "Camunda user experience",
-        "Camunda 사용 경험"
-      ],
-      "summary": [
-        "A reviewer values automation of complex workflows and easy integration but says community support is limited and adoption is not widespread.",
-        "리뷰어는 복잡한 워크플로 자동화와 쉬운 통합을 높이 평가하면서도 커뮤니티 지원이 적고 사용 저변이 넓지 않다고 말했다."
-      ],
-      "text": "A reviewer values automation of complex workflows and easy integration but says community support is limited and adoption is not widespread.",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-4829340",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-4829340",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8043674",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-05-08",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "It's all about Workflows",
-      "titleI18n": [
-        "It's all about Workflows",
-        "핵심은 워크플로"
-      ],
-      "summary": [
-        "A reviewer finds it easy to create workflows and integrate REST APIs or microservices, but says making changes and monitoring can become too complex.",
-        "리뷰어는 워크플로 생성과 REST API·마이크로서비스 연동이 쉽다고 평가하면서도 변경과 모니터링이 지나치게 복잡해질 수 있다고 했다."
-      ],
-      "text": "A reviewer finds it easy to create workflows and integrate REST APIs or microservices, but says making changes and monitoring can become too complex.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8043674",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8043674",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8027742",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-05-09",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda is a great generic tool for process orchestration",
-      "titleI18n": [
-        "Camunda is a great generic tool for process orchestration",
-        "프로세스 오케스트레이션을 위한 훌륭한 범용 도구"
-      ],
-      "summary": [
-        "A reviewer describes Camunda as a stable, well-documented generic solution, though its usage can get complex and may need support.",
-        "리뷰어는 Camunda를 안정적이고 문서가 잘된 범용 솔루션으로 보면서도, 사용이 복잡해질 수 있고 지원이 필요할 수 있다고 했다."
-      ],
-      "text": "A reviewer describes Camunda as a stable, well-documented generic solution, though its usage can get complex and may need support.",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8027742",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8027742",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8245483",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-06-22",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda Review",
-      "titleI18n": [
-        "Camunda Review",
-        "Camunda 리뷰"
-      ],
-      "summary": [
-        "A reviewer likes that the workflow mechanism tracks statuses but sometimes finds it very difficult to track issues or errors.",
-        "리뷰어는 워크플로 메커니즘이 상태를 추적해 주는 점을 좋아하면서도 이슈나 오류를 추적하기가 매우 어려울 때가 있다고 했다."
-      ],
-      "text": "A reviewer likes that the workflow mechanism tracks statuses but sometimes finds it very difficult to track issues or errors.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8245483",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8245483",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-8771394",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-10-26",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great BPMN framework",
-      "titleI18n": [
-        "Great BPMN framework",
-        "훌륭한 BPMN 프레임워크"
-      ],
-      "summary": [
-        "A reviewer likes the easy development and flexible customisation and only dislikes the self-managed setup for Camunda 8.",
-        "리뷰어는 쉬운 개발과 유연한 커스터마이징을 좋아하고, Camunda 8의 자체 관리형 설치만 아쉽다고 했다."
-      ],
-      "text": "A reviewer likes the easy development and flexible customisation and only dislikes the self-managed setup for Camunda 8.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8771394",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-8771394",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11173051",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2025-05-15",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda Con 2025",
-      "titleI18n": [
-        "Camunda Con 2025",
-        "CamundaCon 2025"
-      ],
-      "summary": [
-        "A CamundaCon 2025 attendee thanks the team for the event but notes that not all questions were answered.",
-        "CamundaCon 2025 참석자는 행사에 감사하면서도 모든 질문에 답을 얻지는 못했다고 전했다."
-      ],
-      "text": "A CamundaCon 2025 attendee thanks the team for the event but notes that not all questions were answered.",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11173051",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11173051",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11168162",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2025-05-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "process orchestration ++",
-      "titleI18n": [
-        "process orchestration ++",
-        "프로세스 오케스트레이션 ++"
-      ],
-      "summary": [
-        "A reviewer likes the different deployment models and connectors to various systems but found getting started and getting up to speed challenging.",
-        "리뷰어는 다양한 배포 모델과 여러 시스템 커넥터를 좋아하면서도 시작하고 적응하는 과정이 어려웠다고 말했다."
-      ],
-      "text": "A reviewer likes the different deployment models and connectors to various systems but found getting started and getting up to speed challenging.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168162",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11168162",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11168172",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2025-05-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great orchistrator",
-      "titleI18n": [
-        "Great orchistrator",
-        "훌륭한 오케스트레이터"
-      ],
-      "summary": [
-        "A reviewer considers it a good business orchestration tool but says self-managed setup on OpenShift takes some time.",
-        "리뷰어는 비즈니스 오케스트레이션 도구로 좋다고 보면서도 OpenShift에서의 자체 관리형 설치는 시간이 걸린다고 했다."
-      ],
-      "text": "A reviewer considers it a good business orchestration tool but says self-managed setup on OpenShift takes some time.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168172",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11168172",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "g2-camunda-11168186",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2025-05-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Flexible and powerful",
-      "titleI18n": [
-        "Flexible and powerful",
-        "유연하고 강력함"
-      ],
-      "summary": [
-        "A reviewer finds it very flexible and simple to implement use cases, and easy to integrate while exploring different use cases.",
-        "리뷰어는 매우 유연하고 유스케이스 구현이 간단하며 다양한 유스케이스를 살펴보는 동안 통합도 쉽다고 평가했다."
-      ],
-      "text": "A reviewer finds it very flexible and simple to implement use cases, and easy to integrate while exploring different use cases.",
-      "topic": "value",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168186",
-      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-11168186",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-prasanna-20261206",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 4,
-      "date": "2026-12-06",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "A solid choice for workflow automation with strong flexibility",
-      "titleI18n": [
-        "A solid choice for workflow automation with strong flexibility",
-        "유연성이 뛰어난 워크플로 자동화의 든든한 선택"
-      ],
-      "summary": [
-        "A trial user praises BPMN visual modeling, flexibility and a helpful community knowledge base, but says the learning curve gets steep beyond basic workflows and advanced features need technical expertise.",
-        "체험 사용자는 BPMN 시각 모델링과 유연성, 커뮤니티 지식베이스를 칭찬하면서도 기본 워크플로를 넘어서면 학습 곡선이 가파르고 고급 기능에는 기술 전문성이 필요하다고 했다."
-      ],
-      "text": "A trial user praises BPMN visual modeling, flexibility and a helpful community knowledge base, but says the learning curve gets steep beyond basic workflows and advanced features need technical expertise.",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-josep-20221205",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
       "rating": 5,
-      "date": "2022-12-05",
+      "date": "2026-10-12",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Camunda, an excellent solution for business automation, standardization and process improvement.",
+      "title": "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
       "titleI18n": [
-        "Camunda, an excellent solution for business automation, standardization and process improvement.",
-        "비즈니스 자동화·표준화·프로세스 개선을 위한 뛰어난 솔루션"
+        "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
+        "Camunda 8: 복잡한 엔터프라이즈 프로세스를 위한 현대적·클라우드 네이티브 오케스트레이션"
       ],
       "summary": [
-        "A business change manager highlights the flexible BPMN/DMN framework, a modeler that cuts development time and broad integration options.",
-        "비즈니스 체인지 매니저는 유연한 BPMN·DMN 프레임워크와 개발 시간을 줄여 주는 모델러, 폭넓은 통합 옵션을 강점으로 꼽았다."
+        "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
+        "대출 시스템 관리자는 Camunda 8을 BPMN·Zeebe 기반의 성숙한 크로스 시스템 오케스트레이션 플랫폼으로 평가하면서도, Camunda 7에서의 마이그레이션에는 계획과 Kubernetes·DevOps 역량이 필요하다고 말했다."
       ],
-      "text": "A business change manager highlights the flexible BPMN/DMN framework, a modeler that cuts development time and broad integration options.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-gabrielc-20231120",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 4,
-      "date": "2023-11-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Very expensive tool specifically built for JAVA ecosystems",
-      "titleI18n": [
-        "Very expensive tool specifically built for JAVA ecosystems",
-        "JAVA 생태계에 특화된 매우 비싼 도구"
-      ],
-      "summary": [
-        "A full-stack developer liked the modeler, BPMN standard support and Operate/Cockpit visibility, but calls the roughly 50k USD/year price prohibitive and says the free edition lacks Operate, which made them drop the project.",
-        "풀스택 개발자는 모델러와 BPMN 표준 지원, Operate·Cockpit의 가시성을 좋아했지만 연 5만 달러 수준의 가격이 부담스럽고 무료 버전에 Operate가 없어 프로젝트를 접어야 했다고 말했다."
-      ],
-      "text": "A full-stack developer liked the modeler, BPMN standard support and Operate/Cockpit visibility, but calls the roughly 50k USD/year price prohibitive and says the free edition lacks Operate, which made them drop the project.",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-ceo-20241128",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2024-11-28",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "10 years+ experience using Camunda as process orchestration engine",
-      "titleI18n": [
-        "10 years+ experience using Camunda as process orchestration engine",
-        "프로세스 오케스트레이션 엔진으로 10년 이상 써 온 Camunda"
-      ],
-      "summary": [
-        "A CEO with 10+ years of Camunda experience praises its stable, reliable engine and freely available documentation, noting Camunda 8 has largely closed the feature gap with Camunda 7 by version 8.6.",
-        "Camunda를 10년 넘게 써 온 CEO는 안정적이고 신뢰할 수 있는 엔진과 무료 공개 문서를 칭찬하며, Camunda 8이 8.6 버전에서 Camunda 7과의 기능 격차를 거의 따라잡았다고 평했다."
-      ],
-      "text": "A CEO with 10+ years of Camunda experience praises its stable, reliable engine and freely available documentation, noting Camunda 8 has largely closed the feature gap with Camunda 7 by version 8.6.",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-manuelg-20240502",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2024-05-02",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda is the best BPM in the market right now!",
-      "titleI18n": [
-        "Camunda is the best BPM in the market right now!",
-        "지금 시장에서 최고의 BPM"
-      ],
-      "summary": [
-        "A software engineer praises Camunda's versatility, scalability and community support, while noting an initial learning curve and that some advanced features are enterprise-only.",
-        "소프트웨어 엔지니어는 Camunda의 다재다능함과 확장성, 커뮤니티 지원을 칭찬하면서도 초기 학습 곡선과 일부 고급 기능이 엔터프라이즈 전용인 점을 언급했다."
-      ],
-      "text": "A software engineer praises Camunda's versatility, scalability and community support, while noting an initial learning curve and that some advanced features are enterprise-only.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-bogdann-20170517",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2017-05-17",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "best open source process engine",
-      "titleI18n": [
-        "best open source process engine",
-        "최고의 오픈소스 프로세스 엔진"
-      ],
-      "summary": [
-        "A chief business architect calls it a lightweight, fast engine with strong BPMN/DMN/CMMN compliance and a great free modeler, though it is developer-oriented and not aimed at low-code business users.",
-        "최고 비즈니스 아키텍트는 BPMN·DMN·CMMN 호환성과 뛰어난 무료 모델러를 갖춘 가볍고 빠른 엔진이라고 평하면서, 개발자 중심이라 로우코드를 기대하는 일반 업무 사용자에게는 맞지 않는다고 덧붙였다."
-      ],
-      "text": "A chief business architect calls it a lightweight, fast engine with strong BPMN/DMN/CMMN compliance and a great free modeler, though it is developer-oriented and not aimed at low-code business users.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-mktops-20240213",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2024-02-13",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "The Industry standard BPMN platform",
-      "titleI18n": [
-        "The Industry standard BPMN platform",
-        "업계 표준 BPMN 플랫폼"
-      ],
-      "summary": [
-        "A marketing operations manager praises BPMN workflow design that scales for any business size but says the learning curve is significant even for seasoned specialists and hiring Camunda experts is expensive.",
-        "마케팅 운영 매니저는 어떤 규모의 비즈니스로도 확장되는 BPMN 워크플로 설계를 칭찬하면서도, 숙련된 전문가에게도 학습 곡선이 크고 Camunda 전문가 채용 비용이 비싸다고 말했다."
-      ],
-      "text": "A marketing operations manager praises BPMN workflow design that scales for any business size but says the learning curve is significant even for seasoned specialists and hiring Camunda experts is expensive.",
+      "text": "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
       "topic": "onboarding",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-sonjas-20240913",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 2,
-      "date": "2024-09-13",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Vertrieb: \"6\" setzen!",
-      "titleI18n": [
-        "Vertrieb: \"6\" setzen!",
-        "영업: '6점'을 주고 싶다!"
-      ],
-      "summary": [
-        "A CEO who tried the free version says the sales and customer service experience was underground, leaving questions unanswered unless she shared her project publicly in the community.",
-        "무료 버전을 체험한 CEO는 영업·고객 서비스 경험이 최악이었고, 프로젝트를 공개 커뮤니티에 공유하지 않으면 질문에 답을 받지 못했다고 비판했다."
-      ],
-      "text": "A CEO who tried the free version says the sales and customer service experience was underground, leaving questions unanswered unless she shared her project publicly in the community.",
-      "topic": "support",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-ronw-20210422",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 4,
-      "date": "2021-04-22",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Simple BPMN Workflow builder at the right price.",
-      "titleI18n": [
-        "Simple BPMN Workflow builder at the right price.",
-        "적당한 가격의 간단한 BPMN 워크플로 빌더"
-      ],
-      "summary": [
-        "A business applications manager values that it is free and simple for swim-lane workflows, but misses the ability to link workflow documents and choose fonts.",
-        "비즈니스 애플리케이션 매니저는 무료이면서 스윔레인 워크플로를 만들기 간단하다는 점을 높이 평가하면서도, 워크플로 문서 연결과 글꼴 선택 기능이 없다고 아쉬워했다."
-      ],
-      "text": "A business applications manager values that it is free and simple for swim-lane workflows, but misses the ability to link workflow documents and choose fonts.",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "capterra-micheleg-20230214",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Capterra",
-      "rating": 4,
-      "date": "2023-02-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "günstiges Tool in der Gratisversion",
-      "titleI18n": [
-        "günstiges Tool in der Gratisversion",
-        "무료 버전도 쓸 만한 저렴한 도구"
-      ],
-      "summary": [
-        "A service practice manager finds it self-explanatory and easy for sharing processes with others, but notes that not all features are included in the free version.",
-        "서비스 실무 매니저는 설명이 직관적이고 프로세스 공유가 쉽다고 평가하면서, 무료 버전에는 모든 기능이 포함되지 않는다고 언급했다."
-      ],
-      "text": "A service practice manager finds it self-explanatory and easy for sharing processes with others, but notes that not all features are included in the free version.",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "listingUrl": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "trustradius-animesh-20230412",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "TrustRadius",
-      "rating": 5,
-      "date": "2023-04-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Pros and Cons of Camunda Platform",
-      "titleI18n": [
-        "Pros and Cons of Camunda Platform",
-        "Camunda Platform의 장단점"
-      ],
-      "summary": [
-        "An athenahealth engineer praises workflow visibility, incident tracking and microservice integration, but says documentation is daunting for beginners, version migrations are hard and heap-memory issues can leave processes stuck (rated 9 out of 10 on TrustRadius).",
-        "athenahealth 엔지니어는 워크플로 가시성과 인시던트 추적, 마이크로서비스 통합을 칭찬하면서도 초보자에게 문서가 어렵고 버전 간 마이그레이션이 힘들며 힙 메모리 문제로 프로세스가 멈출 수 있다고 했다(TrustRadius 10점 만점에 9점)."
-      ],
-      "text": "An athenahealth engineer praises workflow visibility, incident tracking and microservice integration, but says documentation is daunting for beginners, version migrations are hard and heap-memory issues can leave processes stuck (rated 9 out of 10 on TrustRadius).",
-      "topic": "support",
-      "url": "https://www.trustradius.com/reviews/camunda-platform-2023-04-10-06-11-55",
-      "listingUrl": "https://www.trustradius.com/reviews/camunda-platform-2023-04-10-06-11-55",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "trustradius-sunny-20211220",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "TrustRadius",
-      "rating": 5,
-      "date": "2021-12-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Camunda Platform is the ideal solution for any type of business or automation",
-      "titleI18n": [
-        "Camunda Platform is the ideal solution for any type of business or automation",
-        "어떤 비즈니스·자동화에도 이상적인 솔루션"
-      ],
-      "summary": [
-        "A senior software engineer at Coditas says Camunda is very easy to integrate with an informative dashboard, but notes it did not support Java LocalDate (rated 9 out of 10).",
-        "Coditas의 선임 소프트웨어 엔지니어는 통합이 쉽고 대시보드가 유용하다고 평가하면서도 Java LocalDate를 지원하지 않는다고 지적했다(10점 만점에 9점)."
-      ],
-      "text": "A senior software engineer at Coditas says Camunda is very easy to integrate with an informative dashboard, but notes it did not support Java LocalDate (rated 9 out of 10).",
-      "topic": "reliability",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
-      "listingUrl": "https://www.trustradius.com/products/camunda/reviews",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "trustradius-scott-20200524",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "TrustRadius",
-      "rating": 5,
-      "date": "2020-05-24",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "A great product to support developer's leveraging processes in their critical enterprise applications",
-      "titleI18n": [
-        "A great product to support developer's leveraging processes in their critical enterprise applications",
-        "핵심 엔터프라이즈 애플리케이션에서 프로세스를 활용하는 개발자를 위한 훌륭한 제품"
-      ],
-      "summary": [
-        "A BP3 founder praises the standards-based engine, open-source code, comprehensive APIs and documentation, but says Camunda expects customers to build their own UIs and is under-covered in analyst reports (rated 9 out of 10).",
-        "BP3 창업자는 표준 기반 엔진과 오픈소스 코드, 방대한 API·문서를 높이 평가하면서도 UI는 고객이 직접 만들어야 하고 애널리스트 리포트 노출이 적다고 말했다(10점 만점에 9점)."
-      ],
-      "text": "A BP3 founder praises the standards-based engine, open-source code, comprehensive APIs and documentation, but says Camunda expects customers to build their own UIs and is under-covered in analyst reports (rated 9 out of 10).",
-      "topic": "value",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
-      "listingUrl": "https://www.trustradius.com/products/camunda/reviews",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "trustradius-verified-20190108",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "TrustRadius",
-      "rating": 3,
-      "date": "2019-01-08",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Capable and cost effective, but has a very high technical hurdle",
-      "titleI18n": [
-        "Capable and cost effective, but has a very high technical hurdle",
-        "유능하고 비용 효율적이지만 기술 허들이 매우 높음"
-      ],
-      "summary": [
-        "An analyst user calls Camunda capable and cost-effective but says the GUI is unintuitive, documentation is thin, the community is small and highly technical, and support is hard to access without the paid version (rated 6 out of 10).",
-        "분석 사용자는 유능하고 비용 효율적이라고 평가하면서도 GUI가 직관적이지 않고 문서가 부실하며, 커뮤니티가 작고 기술적이고 유료 버전 없이는 지원에 접근하기 어렵다고 했다(10점 만점에 6점)."
-      ],
-      "text": "An analyst user calls Camunda capable and cost-effective but says the GUI is unintuitive, documentation is thin, the community is small and highly technical, and support is hard to access without the paid version (rated 6 out of 10).",
-      "topic": "onboarding",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
-      "listingUrl": "https://www.trustradius.com/products/camunda/reviews",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
+      "listingUrl": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
       "collectedAt": "2026-12-21"
     },
     {
@@ -973,31 +398,6 @@
       "topic": "onboarding",
       "url": "https://www.trustpilot.com/reviews/6aa1e32e53154e152ac283ff",
       "listingUrl": "https://www.trustpilot.com/reviews/6aa1e32e53154e152ac283ff",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "gartner-verified-20260616",
-      "companyId": "camunda",
-      "company": "Camunda",
-      "platform": "Gartner Peer Insights",
-      "rating": 5,
-      "date": "2026-06-16",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "camunda delivers enterprise-grade process orchestration with seamless spring boot integration and production ready performance",
-      "titleI18n": [
-        "camunda delivers enterprise-grade process orchestration with seamless spring boot integration and production ready performance",
-        "Camunda, 매끄러운 Spring Boot 통합과 프로덕션급 성능의 엔터프라이즈 프로세스 오케스트레이션"
-      ],
-      "summary": [
-        "A senior software developer in banking says Camunda is a solid enterprise-grade BPM engine that faithfully implements BPMN/DMN with strong Java/Spring Boot support, but notes error-prone initial setup, limited advanced BPMN documentation and breaking changes on upgrades.",
-        "은행권 선임 소프트웨어 개발자는 Camunda가 BPMN·DMN을 충실히 구현하고 Java·Spring Boot 지원이 강한 프로덕션급 엔진이라고 평가하면서도, 초기 설정이 까다롭고 고급 BPMN 문서가 부족하며 업그레이드 시 호환성이 깨지는 변경이 있다고 지적했다."
-      ],
-      "text": "A senior software developer in banking says Camunda is a solid enterprise-grade BPM engine that faithfully implements BPMN/DMN with strong Java/Spring Boot support, but notes error-prone initial setup, limited advanced BPMN documentation and breaking changes on upgrades.",
-      "topic": "support",
-      "url": "https://www.gartner.com/reviews/product/camunda-881347480",
-      "listingUrl": "https://www.gartner.com/reviews/product/camunda-881347480",
       "collectedAt": "2026-12-21"
     }
   ],
@@ -1129,703 +529,478 @@
   ],
   "competitorReviews": [
     {
-      "id": "appian-review-12913672",
-      "companyId": "appian",
-      "company": "Appian",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2026-07-21",
+      "id": "st-9f06892444ad",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-24",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Good for Automation, Needs Better Affordability and UI Enhancements",
+      "title": "Sentry.io node: Get All with Limit returns undefined / throws (inverted limit check in sentryApiRequestAllItems)",
       "titleI18n": [
-        "Good for Automation, Needs Better Affordability and UI Enhancements",
-        "자동화에는 좋지만 가격과 UI 개선 필요"
+        "Sentry.io node: Get All with Limit returns undefined / throws (inverted limit check in sentryApiRequestAllItems)",
+        "Sentry.io 노드: Limit을 쓰는 Get All이 undefined를 반환하거나 예외를 던짐"
       ],
       "summary": [
-        "A reviewer likes Appian's reusable components but says the high price mainly targets large enterprises and the UI and components need modernizing.",
-        "리뷰어는 Appian의 재사용 컴포넌트를 좋아하면서도 높은 가격 때문에 대기업 위주이며 UI와 컴포넌트가 구식이라고 평가했다."
+        "With Return All off (the default) and Limit at its default of 100, Sentry.io Get All operations fail instead of returning results. Event/Issue/Project/Release/Team Get All throw a TypeError; Organization Get All silently returns empty output.",
+        "Return All을 끄고(기본값) Limit을 기본값 100으로 두면 Sentry.io Get All 작업이 결과를 반환하는 대신 실패한다. Event/Issue/Project/Release/Team Get All은 TypeError를 던지고, Organization Get All은 조용히 빈 출력을 반환한다."
       ],
-      "text": "A reviewer likes Appian's reusable components but says the high price mainly targets large enterprises and the UI and components need modernizing.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/appian/reviews/appian-review-12913672",
-      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-12913672",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "appian-review-7008581",
-      "companyId": "appian",
-      "company": "Appian",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2022-08-19",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Probably wouldn't recommend for any data heavy applications.",
-      "titleI18n": [
-        "Probably wouldn't recommend for any data heavy applications.",
-        "데이터가 많은 애플리케이션에는 추천하지 않음"
-      ],
-      "summary": [
-        "A government user finds the design interface nice but says Appian is hard to debug, awkward for data-heavy computation and too constrained in how variables are passed.",
-        "공공 부문 사용자는 디자인 인터페이스는 괜찮지만 디버깅이 어렵고 데이터 연산이 많은 업무에는 부적합하며 변수 전달 방식이 제한적이라고 말했다."
-      ],
-      "text": "A government user finds the design interface nice but says Appian is hard to debug, awkward for data-heavy computation and too constrained in how variables are passed.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/appian/reviews/appian-review-7008581",
-      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-7008581",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "appian-review-7006033",
-      "companyId": "appian",
-      "company": "Appian",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2022-08-18",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Compatibility issues with JMeter",
-      "titleI18n": [
-        "Compatibility issues with JMeter",
-        "JMeter와의 호환성 문제"
-      ],
-      "summary": [
-        "A reviewer says Appian does not gel with JMeter performance testing and that the designer UI became harder to navigate after a recent upgrade.",
-        "리뷰어는 Appian이 JMeter 성능 테스트와 잘 맞지 않고 최근 업그레이드 후 디자이너 UI가 더 불편해졌다고 했다."
-      ],
-      "text": "A reviewer says Appian does not gel with JMeter performance testing and that the designer UI became harder to navigate after a recent upgrade.",
+      "text": "With Return All off (the default) and Limit at its default of 100, Sentry.io Get All operations fail instead of returning results. Event/Issue/Project/Release/Team Get All throw a TypeError; Organization Get All silently returns empty output.",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/appian/reviews/appian-review-7006033",
-      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-7006033",
-      "collectedAt": "2026-12-21"
+      "url": "https://github.com/n8n-io/n8n/issues/48659",
+      "listingUrl": "https://github.com/n8n-io/n8n/issues/48659",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "appian-review-9945502",
-      "companyId": "appian",
-      "company": "Appian",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2024-08-01",
+      "id": "st-0c24d14e2961",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-24",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Still looking at Appian",
+      "title": "Summarize slows down when many items have the same split value",
       "titleI18n": [
-        "Still looking at Appian",
-        "아직 Appian을 살펴보는 중"
+        "Summarize slows down when many items have the same split value",
+        "같은 분할 값이 많은 항목이 있으면 Summarize가 급격히 느려짐"
       ],
       "summary": [
-        "A reviewer likes the low-code approach and quick MVP deployment but says the community edition is heavy and hard to get access to.",
-        "리뷰어는 로우코드 방식과 빠른 MVP 배포를 좋아하지만 커뮤니티 에디션은 무겁고 접근하기 어렵다고 말했다."
+        "When I double the number of items in one group, the time to sum them more than triples. The result is correct. The delay occurs when Summarize builds the group. Each call to `group.concat([item])` copies all previous entries. For 20,000 items in one group this copies 199,990,000 previous entries.",
+        "한 그룹의 항목 수를 두 배로 늘리면 합계 계산 시간이 세 배 이상으로 늘어난다. 결과값은 맞다. 지연은 Summarize가 그룹을 만드는 부분에서 생긴다. group.concat([item]) 호출마다 이전 항목을 전부 복사해, 한 그룹에 2만 개가 있으면 1억 9,999만 개를 복사한다."
       ],
-      "text": "A reviewer likes the low-code approach and quick MVP deployment but says the community edition is heavy and hard to get access to.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/appian/reviews/appian-review-9945502",
-      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-9945502",
-      "collectedAt": "2026-12-21"
+      "text": "When I double the number of items in one group, the time to sum them more than triples. The result is correct. The delay occurs when Summarize builds the group. Each call to `group.concat([item])` copies all previous entries. For 20,000 items in one group this copies 199,990,000 previous entries.",
+      "topic": "reliability",
+      "url": "https://github.com/n8n-io/n8n/issues/48671",
+      "listingUrl": "https://github.com/n8n-io/n8n/issues/48671",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "appian-review-9552620",
-      "companyId": "appian",
-      "company": "Appian",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2024-04-18",
+      "id": "st-1056d4088b80",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Solían está bien",
+      "title": "MCP Client Tool sends an empty schema for tool arguments defined with $ref",
       "titleI18n": [
-        "Solían está bien",
-        "예전에는 괜찮았음(스페인어 원제목)"
+        "MCP Client Tool sends an empty schema for tool arguments defined with $ref",
+        "MCP Client Tool, $ref로 정의된 도구 인자에 빈 스키마를 보냄"
       ],
       "summary": [
-        "A Spanish-language reviewer says people expect low-code and fast development, but that is not true for complex apps.",
-        "스페인어 리뷰어는 사람들이 로우코드와 빠른 개발을 기대하지만 복잡한 앱에서는 그렇지 않다고 말했다."
+        "The MCP Client Tool drops the schema of any tool argument that the MCP server describes with a local `$ref` (`#/$defs/...` or `#/definitions/...`). The MCP Python SDK and FastMCP do this for every argument typed as a Pydantic model.",
+        "MCP 서버가 로컬 $ref(#/$defs/... 또는 #/definitions/...)로 정의한 도구 인자의 스키마를 MCP Client Tool이 버린다. MCP Python SDK와 FastMCP는 Pydantic 모델로 타입이 지정된 모든 인자에 이 방식을 쓴다."
       ],
-      "text": "A Spanish-language reviewer says people expect low-code and fast development, but that is not true for complex apps.",
+      "text": "The MCP Client Tool drops the schema of any tool argument that the MCP server describes with a local `$ref` (`#/$defs/...` or `#/definitions/...`). The MCP Python SDK and FastMCP do this for every argument typed as a Pydantic model.",
+      "topic": "reliability",
+      "url": "https://github.com/n8n-io/n8n/issues/48623",
+      "listingUrl": "https://github.com/n8n-io/n8n/issues/48623",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-95b4bec5fc01",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "SMTP credential test fails with no message when the host resolves to several addresses, such as localhost",
+      "titleI18n": [
+        "SMTP credential test fails with no message when the host resolves to several addresses, such as localhost",
+        "호스트가 localhost처럼 여러 주소로 해석되면 SMTP 자격 증명 테스트가 아무 메시지 없이 실패"
+      ],
+      "summary": [
+        "When the connection test of an SMTP credential fails for a host name that resolves to more than one address, such as `localhost` (`::1` and `127.0.0.1`), the test returns `status: \"Error\"` with an empty `message`.",
+        "localhost(::1, 127.0.0.1)처럼 주소가 여러 개로 해석되는 호스트 이름에서 SMTP 자격 증명 연결 테스트가 실패하면, 테스트는 빈 message와 함께 status: \"Error\"를 반환한다."
+      ],
+      "text": "When the connection test of an SMTP credential fails for a host name that resolves to more than one address, such as `localhost` (`::1` and `127.0.0.1`), the test returns `status: \"Error\"` with an empty `message`.",
+      "topic": "reliability",
+      "url": "https://github.com/n8n-io/n8n/issues/48646",
+      "listingUrl": "https://github.com/n8n-io/n8n/issues/48646",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-f45b1b174598",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "n8n Community Forum",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Multi-worker Queue Mode on n8n 3.6.5: how are you alerting when 1 of 2 workers OOMs (Exit 137) while /healthz stays green?",
+      "titleI18n": [
+        "Multi-worker Queue Mode on n8n 3.6.5: how are you alerting when 1 of 2 workers OOMs (Exit 137) while /healthz stays green?",
+        "n8n 3.6.5 멀티 워커 큐 모드: /healthz는 정상인데 워커 1개가 OOM(Exit 137)으로 죽을 때 어떻게 알림을 받나요?"
+      ],
+      "summary": [
+        "I'm running self-hosted n8n in Queue Mode with 2 workers (concurrency=2 each) and tested what happens when 1 worker gets OOM-killed (SIGKILL / Exit 137): main /healthz stayed 200 OK ... Real 20-job batch throughput dropped -50.2% (6.52s → 13.11s, 3.07 → 1.53 jobs/s).",
+        "self-hosted n8n을 워커 2개(각 동시성 2) 큐 모드로 운영 중인데, 워커 1개가 OOM으로 죽었을 때(SIGKILL / Exit 137) 어떻게 되는지 시험해 봤다. 메인 /healthz는 200 OK로 남았고, 실제 20개 배치 처리량은 50.2% 떨어졌다(6.52초 → 13.11초, 3.07 → 1.53 jobs/s)."
+      ],
+      "text": "I'm running self-hosted n8n in Queue Mode with 2 workers (concurrency=2 each) and tested what happens when 1 worker gets OOM-killed (SIGKILL / Exit 137): main /healthz stayed 200 OK ... Real 20-job batch throughput dropped -50.2% (6.52s → 13.11s, 3.07 → 1.53 jobs/s).",
+      "topic": "reliability",
+      "url": "https://community.n8n.io/t/multi-worker-queue-mode-on-n8n-3-6-5-how-are-you-alerting-when-1-of-2-workers-ooms-exit-137-while-healthz-and-canaries-stay-green/339657",
+      "listingUrl": "https://community.n8n.io/t/multi-worker-queue-mode-on-n8n-3-6-5-how-are-you-alerting-when-1-of-2-workers-ooms-exit-137-while-healthz-and-canaries-stay-green/339657",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-1854e68b6639",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "n8n Community Forum",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Does n8n Cloud log Query Auth credentials or complete request URLs?",
+      "titleI18n": [
+        "Does n8n Cloud log Query Auth credentials or complete request URLs?",
+        "n8n Cloud는 Query Auth 자격 증명이나 전체 요청 URL을 로그에 남기나요?"
+      ],
+      "summary": [
+        "Does n8n Cloud guarantee that an HTTP Request using Query Auth will not record the query credential or complete request URL in execution data, error messages, server, proxy or diagnostic logs? Is there a supported configuration that prevents this, including failed requests? Please link documentation.",
+        "Query Auth를 쓰는 HTTP Request가 쿼리 자격 증명이나 전체 요청 URL을 실행 데이터, 오류 메시지, 서버·프록시·진단 로그에 남기지 않는다고 n8n Cloud가 보장하나요? 실패한 요청까지 포함해 이를 막는 지원 설정이 있나요? 문서 링크를 부탁합니다."
+      ],
+      "text": "Does n8n Cloud guarantee that an HTTP Request using Query Auth will not record the query credential or complete request URL in execution data, error messages, server, proxy or diagnostic logs? Is there a supported configuration that prevents this, including failed requests? Please link documentation.",
+      "topic": "trust",
+      "url": "https://community.n8n.io/t/does-n8n-cloud-log-query-auth-credentials-or-complete-request-urls/339676",
+      "listingUrl": "https://community.n8n.io/t/does-n8n-cloud-log-query-auth-credentials-or-complete-request-urls/339676",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-c2d0b579389a",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "n8n Community Forum",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "N8N101 /SECTION 1 AND 2: Forbidden - perhaps check your credentials? Authorization data is wrong!",
+      "titleI18n": [
+        "N8N101 /SECTION 1 AND 2: Forbidden - perhaps check your credentials? Authorization data is wrong!",
+        "n8n 101 강의 1·2섹션: Forbidden - 자격 증명을 확인하라는 오류, Authorization data is wrong!"
+      ],
+      "summary": [
+        "Following the official n8n Academy course (Section 1, hands-on HTTP Request exercise against learn.app.n8n.cloud) the request returns: \"errorMessage\": \"Forbidden - perhaps check your credentials?\", \"errorDescription\": \"Authorization data is wrong!\", httpCode 403.",
+        "공식 n8n 아카데미 강의(1섹션, learn.app.n8n.cloud를 대상으로 한 HTTP Request 실습)를 그대로 따라 하면 요청이 \"Forbidden - perhaps check your credentials?\" / \"Authorization data is wrong!\" 오류와 403을 돌려준다."
+      ],
+      "text": "Following the official n8n Academy course (Section 1, hands-on HTTP Request exercise against learn.app.n8n.cloud) the request returns: \"errorMessage\": \"Forbidden - perhaps check your credentials?\", \"errorDescription\": \"Authorization data is wrong!\", httpCode 403.",
+      "topic": "onboarding",
+      "url": "https://community.n8n.io/t/n8n101-section-1-and-2-forbidden-perhaps-check-your-credentials-authorization-data-is-wrong/339662",
+      "listingUrl": "https://community.n8n.io/t/n8n101-section-1-and-2-forbidden-perhaps-check-your-credentials-authorization-data-is-wrong/339662",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-88a84af06e8b",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "MySQL schema update cannot be resumed after a partial failure",
+      "titleI18n": [
+        "MySQL schema update cannot be resumed after a partial failure",
+        "MySQL 스키마 업데이트가 부분 실패 후 재개되지 않음"
+      ],
+      "summary": [
+        "If `temporal-sql-tool update-schema` is interrupted partway through a version (connection lost, pod evicted, lock wait timeout), running it again should skip the statements that were already applied and finish the update.",
+        "temporal-sql-tool update-schema가 버전 적용 도중(연결 끊김, 파드 축출, 락 대기 타임아웃) 중단되면, 다시 실행했을 때 이미 적용된 구문은 건너뛰고 업데이트를 마칠 수 있어야 하는데 그렇게 되지 않는다."
+      ],
+      "text": "If `temporal-sql-tool update-schema` is interrupted partway through a version (connection lost, pod evicted, lock wait timeout), running it again should skip the statements that were already applied and finish the update.",
+      "topic": "reliability",
+      "url": "https://github.com/temporalio/temporal/issues/14084",
+      "listingUrl": "https://github.com/temporalio/temporal/issues/14084",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-04ba3609d273",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "S3 and GCS archival queries ignore the UTC offset in StartTime and CloseTime",
+      "titleI18n": [
+        "S3 and GCS archival queries ignore the UTC offset in StartTime and CloseTime",
+        "S3·GCS 아카이브 조회가 StartTime·CloseTime의 UTC 오프셋을 무시함"
+      ],
+      "summary": [
+        "`CloseTime = '2026-12-22T17:44:38+09:00'` and `CloseTime = '2026-12-22T08:44:38Z'` are the same instant, so `ListArchivedWorkflowExecutions` returns the same workflows for both. ... The s3store and gcloud visibility archivers drop the offset ...",
+        "CloseTime 2026-12-22T17:44:38+09:00과 2026-12-22T08:44:38Z는 같은 시점이라 ListArchivedWorkflowExecutions가 둘 다 같은 결과를 내야 하는데, s3store와 gcloud 가시성 아카이버가 오프셋을 버린다."
+      ],
+      "text": "`CloseTime = '2026-12-22T17:44:38+09:00'` and `CloseTime = '2026-12-22T08:44:38Z'` are the same instant, so `ListArchivedWorkflowExecutions` returns the same workflows for both. ... The s3store and gcloud visibility archivers drop the offset ...",
+      "topic": "reliability",
+      "url": "https://github.com/temporalio/temporal/issues/14090",
+      "listingUrl": "https://github.com/temporalio/temporal/issues/14090",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-d9e50341e09d",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "History: persistence retries can hide earlier write uncertainty and cause task loss",
+      "titleI18n": [
+        "History: persistence retries can hide earlier write uncertainty and cause task loss",
+        "History: 영속화 재시도가 이전 쓰기의 불확실성을 숨겨 태스크 유실을 유발할 수 있음"
+      ],
+      "summary": [
+        "When the outcome of a persistence write that adds history tasks is uncertain, its task keys should remain pending until the uncertainty is safely resolved. The queue reader must not advance past task keys whose persistence outcome is still unknown.",
+        "히스토리 태스크를 추가하는 영속화 쓰기의 결과가 불확실할 때는 불확실성이 안전하게 해소될 때까지 해당 태스크 키를 보류 상태로 둬야 하는데, 큐 리더가 영속화 결과를 아직 모르는 태스크 키를 지나쳐 전진한다."
+      ],
+      "text": "When the outcome of a persistence write that adds history tasks is uncertain, its task keys should remain pending until the uncertainty is safely resolved. The queue reader must not advance past task keys whose persistence outcome is still unknown.",
+      "topic": "reliability",
+      "url": "https://github.com/temporalio/temporal/issues/14066",
+      "listingUrl": "https://github.com/temporalio/temporal/issues/14066",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-6c7d6dd64c00",
+      "companyId": "flowable",
+      "company": "Flowable",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Request: 8.0.x patch release with security fixes",
+      "titleI18n": [
+        "Request: 8.0.x patch release with security fixes",
+        "요청: 보안 수정이 포함된 8.0.x 패치 릴리스"
+      ],
+      "summary": [
+        "8.0.0 is the latest public release, and the only one on Spring Boot 4. Teams that run it get flagged by security scanners and have no released version to upgrade to",
+        "8.0.0이 최신 공개 릴리스이자 Spring Boot 4 기반 유일한 버전이다. 이 버전을 쓰는 팀들은 보안 스캐너에 걸리는데 올라갈 만한 릴리스 버전이 없다."
+      ],
+      "text": "8.0.0 is the latest public release, and the only one on Spring Boot 4. Teams that run it get flagged by security scanners and have no released version to upgrade to",
+      "topic": "trust",
+      "url": "https://github.com/flowable/flowable-engine/issues/4371",
+      "listingUrl": "https://github.com/flowable/flowable-engine/issues/4371",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-8e9f4861dc29",
+      "companyId": "flowable",
+      "company": "Flowable",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Missing index on ACT_HI_COMMENT(TASK_ID_) causes ERROR 1020 on MariaDB with innodb_snapshot_isolation=ON when deleting historic tasks",
+      "titleI18n": [
+        "Missing index on ACT_HI_COMMENT(TASK_ID_) causes ERROR 1020 on MariaDB with innodb_snapshot_isolation=ON when deleting historic tasks",
+        "ACT_HI_COMMENT(TASK_ID_) 인덱스 누락으로 MariaDB(innodb_snapshot_isolation=ON)에서 히스토리 태스크 삭제 시 ERROR 1020 발생"
+      ],
+      "summary": [
+        "`ACT_HI_COMMENT` has no index besides the primary key. The DDL for all databases is affected; I checked the create scripts of 7.1.0 and 8.0.0. The mapping in `Comment.xml` deletes by non-indexed columns ...",
+        "ACT_HI_COMMENT에는 기본 키 외에 인덱스가 없다. 모든 DB의 DDL이 해당되며 7.1.0과 8.0.0 생성 스크립트에서 확인했다. Comment.xml의 매핑은 인덱스가 없는 컬럼으로 삭제한다."
+      ],
+      "text": "`ACT_HI_COMMENT` has no index besides the primary key. The DDL for all databases is affected; I checked the create scripts of 7.1.0 and 8.0.0. The mapping in `Comment.xml` deletes by non-indexed columns ...",
+      "topic": "reliability",
+      "url": "https://github.com/flowable/flowable-engine/issues/4367",
+      "listingUrl": "https://github.com/flowable/flowable-engine/issues/4367",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-66e591edb981",
+      "companyId": "flowable",
+      "company": "Flowable",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Exclusive job deleted after it locked its process instance leaves the process instance locked until the lock expires",
+      "titleI18n": [
+        "Exclusive job deleted after it locked its process instance leaves the process instance locked until the lock expires",
+        "익스클루시브 잡이 프로세스 인스턴스를 잠근 뒤 삭제되면, 잠금이 만료될 때까지 프로세스 인스턴스가 잠긴 채 남음"
+      ],
+      "summary": [
+        "Flowable version: 8.0.0 ... PostgreSQL 17, Spring Boot 4.2 with the Flowable Spring Boot starter ... An exclusive async job locks its process instance in one transaction (LockExclusiveJobCmd) and runs in a seco...",
+        "Flowable 8.0.0, PostgreSQL 17, Spring Boot 4.2 환경. 익스클루시브 비동기 잡이 LockExclusiveJobCmd로 프로세스 인스턴스를 한 트랜잭션에서 잠그고 별도 트랜잭션에서 실행되다가 삭제되면, 잠금이 풀릴 때까지 해당 인스턴스가 잠긴 상태로 남는다."
+      ],
+      "text": "Flowable version: 8.0.0 ... PostgreSQL 17, Spring Boot 4.2 with the Flowable Spring Boot starter ... An exclusive async job locks its process instance in one transaction (LockExclusiveJobCmd) and runs in a seco...",
+      "topic": "reliability",
+      "url": "https://github.com/flowable/flowable-engine/issues/4364",
+      "listingUrl": "https://github.com/flowable/flowable-engine/issues/4364",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-371a35adb873",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I spent hours of my life trying to set up n8n Cloud…",
+      "titleI18n": [
+        "I spent hours of my life trying to set up n8n Cloud…",
+        "n8n Cloud 설정에 인생 몇 시간을 갈아 넣었다"
+      ],
+      "summary": [
+        "I spent hours of my life trying to set up n8n Cloud to automate an AI design department for my business. Hours connecting accounts, configuring workflows, setting up Google Sheets, Google Drive, permissions and integrations. And for what? To discover that the solution was ridiculously expensive for what I wanted to achieve.",
+        "회사 AI 디자인 부서를 자동화하려고 n8n Cloud를 설정하는 데 인생 몇 시간을 쏟았다. 계정 연결, 워크플로 구성, 구글 시트·드라이브·권한·연동 설정에 또 몇 시간. 그런데 그 대가는? 내가 원한 것에 비해 터무니없이 비싸다는 사실을 알게 된 것뿐이다."
+      ],
+      "text": "I spent hours of my life trying to set up n8n Cloud to automate an AI design department for my business. Hours connecting accounts, configuring workflows, setting up Google Sheets, Google Drive, permissions and integrations. And for what? To discover that the solution was ridiculously expensive for what I wanted to achieve.",
       "topic": "value",
-      "url": "https://www.g2.com/products/appian/reviews/appian-review-9552620",
-      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-9552620",
-      "collectedAt": "2026-12-21"
+      "url": "https://www.trustpilot.com/reviews/6af9a0e67238e1e961a14594",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af9a0e67238e1e961a14594",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "pega-platform-review-975989",
-      "companyId": "pega",
-      "company": "Pega",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2018-10-17",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Marketing good, under the hood not, what was promised and licenses are terrible",
-      "titleI18n": [
-        "Marketing good, under the hood not, what was promised and licenses are terrible",
-        "마케팅은 좋지만 실제는 다르고 라이선스가 최악"
-      ],
-      "summary": [
-        "A reviewer says Pega's marketing overpromises, that learning to implement a solution is very time-intensive and that licensing is terrible.",
-        "리뷰어는 Pega의 마케팅이 과장되어 있고 솔루션 구현을 배우는 데 많은 시간이 들며 라이선스 조건이 최악이라고 혹평했다."
-      ],
-      "text": "A reviewer says Pega's marketing overpromises, that learning to implement a solution is very time-intensive and that licensing is terrible.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-975989",
-      "listingUrl": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-975989",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "pega-platform-review-593169",
-      "companyId": "pega",
-      "company": "Pega",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2018-01-27",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Aging framework doesn't meet modern needs",
-      "titleI18n": [
-        "Aging framework doesn't meet modern needs",
-        "시대에 뒤처진 프레임워크"
-      ],
-      "summary": [
-        "A reviewer finds Pega gets clunky quickly, lacks complex features, and says their IT team feels constrained and is exiting.",
-        "리뷰어는 Pega가 금방 무거워지고 복잡한 기능이 부족해 IT 팀이 한계를 느끼며 떠날 예정이라고 전했다."
-      ],
-      "text": "A reviewer finds Pega gets clunky quickly, lacks complex features, and says their IT team feels constrained and is exiting.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-593169",
-      "listingUrl": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-593169",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "pega-platform-review-1910470",
-      "companyId": "pega",
-      "company": "Pega",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2019-03-11",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Robust but not that reliable",
-      "titleI18n": [
-        "Robust but not that reliable",
-        "견고해 보이지만 신뢰할 수 없음"
-      ],
-      "summary": [
-        "A reviewer says Pega Robotics behaves differently from its documentation and theoretical description, making accurate development hard.",
-        "리뷰어는 Pega Robotics가 문서와 이론적 설명과 다르게 동작해 정확하게 개발하기 어렵다고 말했다."
-      ],
-      "text": "A reviewer says Pega Robotics behaves differently from its documentation and theoretical description, making accurate development hard.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-1910470",
-      "listingUrl": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-1910470",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "pega-platform-review-7191743",
-      "companyId": "pega",
-      "company": "Pega",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2025-12-09",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Pega Has Performance Problems",
-      "titleI18n": [
-        "Pega Has Performance Problems",
-        "Pega의 성능 문제"
-      ],
-      "summary": [
-        "A reviewer likes no-code automation of complicated processes but says parts of the UI feel outdated and performance slows when apps are not well optimized.",
-        "리뷰어는 복잡한 프로세스의 노코드 자동화를 좋아하면서도 UI 일부가 구식이고 앱을 잘 최적화하지 않으면 성능이 느려진다고 말했다."
-      ],
-      "text": "A reviewer likes no-code automation of complicated processes but says parts of the UI feel outdated and performance slows when apps are not well optimized.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-7191743",
-      "listingUrl": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-7191743",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "pega-platform-review-1586046",
-      "companyId": "pega",
-      "company": "Pega",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2019-01-16",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Technology is great; but licensing is a nightmare",
-      "titleI18n": [
-        "Technology is great; but licensing is a nightmare",
-        "기술은 훌륭하지만 라이선스는 악몽"
-      ],
-      "summary": [
-        "A reviewer praises the RPA technology but says most customers dread dealing with Pega's licensing negotiations.",
-        "리뷰어는 RPA 기술은 훌륭하다고 평가하면서도 고객 대부분이 Pega의 라이선스 협상을 꺼린다고 전했다."
-      ],
-      "text": "A reviewer praises the RPA technology but says most customers dread dealing with Pega's licensing negotiations.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-1586046",
-      "listingUrl": "https://www.g2.com/products/pega-platform/reviews/pega-platform-review-1586046",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "uipath-agentic-automation-review-399720",
-      "companyId": "uipath",
-      "company": "UiPath",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2017-09-26",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "No real value for customers",
-      "titleI18n": [
-        "No real value for customers",
-        "고객에게 실질적 가치 없음"
-      ],
-      "summary": [
-        "A reviewer says support answers fast but got little value from the simple API proxy and prefers writing custom API clients.",
-        "리뷰어는 지원 응답은 빠르지만 단순 API 프록시에서 얻은 가치가 거의 없어 직접 API 클라이언트를 작성하는 편이 낫다고 했다."
-      ],
-      "text": "A reviewer says support answers fast but got little value from the simple API proxy and prefers writing custom API clients.",
-      "topic": "value",
-      "url": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-399720",
-      "listingUrl": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-399720",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "uipath-agentic-automation-review-12817299",
-      "companyId": "uipath",
-      "company": "UiPath",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2026-05-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Easy Setup But Needs Better Data Handling",
-      "titleI18n": [
-        "Easy Setup But Needs Better Data Handling",
-        "설정은 쉽지만 데이터 처리 개선 필요"
-      ],
-      "summary": [
-        "A reviewer says PDF extraction works well but struggles with merged table cells that cannot be unmerged, which hurts extraction.",
-        "리뷰어는 PDF 추출은 잘 되지만 병합된 표 셀을 해제할 수 없어 추출 품질이 떨어진다고 말했다."
-      ],
-      "text": "A reviewer says PDF extraction works well but struggles with merged table cells that cannot be unmerged, which hurts extraction.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-12817299",
-      "listingUrl": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-12817299",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "uipath-agentic-automation-review-1917003",
-      "companyId": "uipath",
-      "company": "UiPath",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2019-03-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Hard to scale",
-      "titleI18n": [
-        "Hard to scale",
-        "확장이 어려움"
-      ],
-      "summary": [
-        "A reviewer says UiPath is quick to stand up a first robot but coordinating several robots creates significant technical debt and overhead.",
-        "리뷰어는 첫 로봇은 빨리 만들 수 있지만 여러 로봇을 조율하려면 기술 부채와 오버헤드가 크게 늘어난다고 말했다."
-      ],
-      "text": "A reviewer says UiPath is quick to stand up a first robot but coordinating several robots creates significant technical debt and overhead.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-1917003",
-      "listingUrl": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-1917003",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "uipath-agentic-automation-review-10397713",
-      "companyId": "uipath",
-      "company": "UiPath",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2024-10-22",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "UI Path for RPA",
-      "titleI18n": [
-        "UI Path for RPA",
-        "RPA용 UiPath"
-      ],
-      "summary": [
-        "A reviewer finds drag-and-drop Studio beginner-friendly but says UiPath holds back more experienced coders with overly verbose activities.",
-        "리뷰어는 드래그앤드롭 스튜디오가 초보자에게 친절하지만 코딩에 능숙해질수록 활동 입력이 과도하게 길어 불편하다고 했다."
-      ],
-      "text": "A reviewer finds drag-and-drop Studio beginner-friendly but says UiPath holds back more experienced coders with overly verbose activities.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-10397713",
-      "listingUrl": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-10397713",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "uipath-agentic-automation-review-2288110",
-      "companyId": "uipath",
-      "company": "UiPath",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2019-05-16",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "It's not the tool I needed.",
-      "titleI18n": [
-        "It's not the tool I needed.",
-        "내게 필요한 도구가 아니었음"
-      ],
-      "summary": [
-        "A reviewer praises UiPath's educational platform but says complex tasks are hard to program, image-based bots perform poorly and the interface could be clearer.",
-        "리뷰어는 UiPath의 교육 플랫폼은 좋다고 평가하면서도 복잡한 작업 프로그래밍이 어렵고 이미지 기반 봇의 성능이 낮으며 인터페이스가 불친절하다고 말했다."
-      ],
-      "text": "A reviewer praises UiPath's educational platform but says complex tasks are hard to program, image-based bots perform poorly and the interface could be clearer.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-2288110",
-      "listingUrl": "https://www.g2.com/products/uipath-agentic-automation/reviews/uipath-agentic-automation-review-2288110",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "bizagi-review-705808",
-      "companyId": "bizagi",
-      "company": "Bizagi",
-      "platform": "G2",
-      "rating": 2,
-      "date": "2018-05-08",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Not the best choice for a core application / RAD tool",
-      "titleI18n": [
-        "Not the best choice for a core application / RAD tool",
-        "핵심 애플리케이션·RAD 도구로는 최선이 아님"
-      ],
-      "summary": [
-        "A reviewer praises the Bizagi Modeler but says the Suite product has many pitfalls and always feels only 90% finished.",
-        "리뷰어는 Bizagi Modeler는 뛰어나지만 Suite 제품은 함정이 많고 항상 90%만 완성된 느낌이라고 말했다."
-      ],
-      "text": "A reviewer praises the Bizagi Modeler but says the Suite product has many pitfalls and always feels only 90% finished.",
-      "topic": "reliability",
-      "url": "https://www.g2.com/products/bizagi/reviews/bizagi-review-705808",
-      "listingUrl": "https://www.g2.com/products/bizagi/reviews/bizagi-review-705808",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "bizagi-review-4575621",
-      "companyId": "bizagi",
-      "company": "Bizagi",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2021-01-28",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "It is not really convenient as other BPM platforms, but quite good as a free one",
-      "titleI18n": [
-        "It is not really convenient as other BPM platforms, but quite good as a free one",
-        "다른 BPM 플랫폼보다 편리하진 않지만 무료로는 괜찮음"
-      ],
-      "summary": [
-        "A reviewer finds it easy to navigate for simple process maps but dislikes that documents cannot be opened directly from Word.",
-        "리뷰어는 간단한 프로세스 맵은 쉽게 시작할 수 있지만 Word에서 문서를 바로 열 수 없다는 점이 아쉽다고 했다."
-      ],
-      "text": "A reviewer finds it easy to navigate for simple process maps but dislikes that documents cannot be opened directly from Word.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/bizagi/reviews/bizagi-review-4575621",
-      "listingUrl": "https://www.g2.com/products/bizagi/reviews/bizagi-review-4575621",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "bizagi-review-2735634",
-      "companyId": "bizagi",
-      "company": "Bizagi",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2019-07-10",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "A good option in the market",
-      "titleI18n": [
-        "A good option in the market",
-        "시장에서 괜찮은 선택지"
-      ],
-      "summary": [
-        "A reviewer values Bizagi's integration capacity but says getting started is tedious, the community is weak and the tool is not widely adopted.",
-        "리뷰어는 통합 역량을 높이 평가하면서도 시작 과정이 번거롭고 커뮤니티가 약하며 사용자가 많지 않다고 말했다."
-      ],
-      "text": "A reviewer values Bizagi's integration capacity but says getting started is tedious, the community is weak and the tool is not widely adopted.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/bizagi/reviews/bizagi-review-2735634",
-      "listingUrl": "https://www.g2.com/products/bizagi/reviews/bizagi-review-2735634",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "bizagi-review-2089854",
-      "companyId": "bizagi",
-      "company": "Bizagi",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2019-04-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Nice BPM tool",
-      "titleI18n": [
-        "Nice BPM tool",
-        "괜찮은 BPM 도구"
-      ],
-      "summary": [
-        "A reviewer finds Bizagi easy to use but says it did not offer a comprehensive BPM solution for their requirements.",
-        "리뷰어는 Bizagi가 쓰기 쉽다고 보면서도 자사 요구사항을 모두 충족하는 종합적인 BPM 해법은 아니었다고 평가했다."
-      ],
-      "text": "A reviewer finds Bizagi easy to use but says it did not offer a comprehensive BPM solution for their requirements.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/bizagi/reviews/bizagi-review-2089854",
-      "listingUrl": "https://www.g2.com/products/bizagi/reviews/bizagi-review-2089854",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "flowable-platform-review-8705928",
+      "id": "st-14fb8314bb3a",
       "companyId": "flowable",
       "company": "Flowable",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-10-12",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-15",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Ultimate lowcode platform to help you automate your webapp",
+      "title": "REST API returns process variables despite returnVariables=false in Flowable 8.0.0",
       "titleI18n": [
-        "Ultimate lowcode platform to help you automate your webapp",
-        "웹앱 자동화를 돕는 로우코드 플랫폼"
+        "REST API returns process variables despite returnVariables=false in Flowable 8.0.0",
+        "Flowable 8.0.0에서 returnVariables=false인데도 REST API가 프로세스 변수를 반환"
       ],
       "summary": [
-        "A reviewer likes the form editor for designing new forms and pages but finds the user experience unintuitive, especially workspace management.",
-        "리뷰어는 새 폼과 페이지를 쉽게 디자인할 수 있는 폼 에디터를 좋아하지만 워크스페이스 관리 등 사용자 경험이 직관적이지 않다고 말했다."
+        "In Flowable 8.0.0, `POST /runtime/process-instances` returns process variables even when the request explicitly sets `\"returnVariables\": false`.",
+        "Flowable 8.0.0에서 요청에 \"returnVariables\": false를 명시해도 POST /runtime/process-instances가 프로세스 변수를 그대로 반환한다."
       ],
-      "text": "A reviewer likes the form editor for designing new forms and pages but finds the user experience unintuitive, especially workspace management.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8705928",
-      "listingUrl": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8705928",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "flowable-platform-review-8747661",
-      "companyId": "flowable",
-      "company": "Flowable",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-10-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Best-in-class application for Audit trails",
-      "titleI18n": [
-        "Best-in-class application for Audit trails",
-        "감사 추적에 뛰어난 애플리케이션"
-      ],
-      "summary": [
-        "A reviewer values the detailed stage overview and audit trail for process governance but says navigation and timestamp-related integration could be easier.",
-        "리뷰어는 프로세스 거버넌스를 위한 단계 개요와 감사 추적을 높이 평가하면서도 내비게이션과 타임스탬프 관련 통합이 더 쉬워지면 좋겠다고 했다."
-      ],
-      "text": "A reviewer values the detailed stage overview and audit trail for process governance but says navigation and timestamp-related integration could be easier.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8747661",
-      "listingUrl": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8747661",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "flowable-platform-review-9034423",
-      "companyId": "flowable",
-      "company": "Flowable",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-12-19",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Efficient, User_friendly Flowable :- Empowering Workflows at our company",
-      "titleI18n": [
-        "Efficient, User_friendly Flowable :- Empowering Workflows at our company",
-        "효율적이고 사용자 친화적인 Flowable"
-      ],
-      "summary": [
-        "A reviewer praises the well-designed UI and seamless task management but notes a steep initial learning curve for intricate workflows and limited UI customisation.",
-        "리뷰어는 잘 설계된 UI와 매끄러운 태스크 관리를 칭찬하면서도 복잡한 워크플로의 초기 학습 곡선이 가파르고 UI 커스터마이징이 제한적이라고 했다."
-      ],
-      "text": "A reviewer praises the well-designed UI and seamless task management but notes a steep initial learning curve for intricate workflows and limited UI customisation.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-9034423",
-      "listingUrl": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-9034423",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "flowable-platform-review-8646986",
-      "companyId": "flowable",
-      "company": "Flowable",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-09-22",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Best Framework and Open Source Tool",
-      "titleI18n": [
-        "Best Framework and Open Source Tool",
-        "훌륭한 프레임워크이자 오픈소스 도구"
-      ],
-      "summary": [
-        "A reviewer likes Flowable's UI and extendable open-source framework but says the community is still small and it needs more marketing and tools.",
-        "리뷰어는 Flowable의 UI와 확장 가능한 오픈소스 프레임워크를 좋아하면서도 커뮤니티가 아직 작고 마케팅과 도구가 더 필요하다고 말했다."
-      ],
-      "text": "A reviewer likes Flowable's UI and extendable open-source framework but says the community is still small and it needs more marketing and tools.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8646986",
-      "listingUrl": "https://www.g2.com/products/flowable-platform/reviews/flowable-platform-review-8646986",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "n8n-review-11990409",
-      "companyId": "n8n",
-      "company": "n8n",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2025-11-21",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Good but too expensive.",
-      "titleI18n": [
-        "Good but too expensive.",
-        "좋지만 너무 비쌈"
-      ],
-      "summary": [
-        "A learner finds n8n easy and versatile with a useful AI assistant, but says the 25 USD per month entry price makes it too expensive to learn on.",
-        "학습자는 n8n이 쉽고 다재다능하며 AI 어시스턴트도 유용하지만, 월 25달러라는 시작 가격이 학습용으로는 부담스럽다고 했다."
-      ],
-      "text": "A learner finds n8n easy and versatile with a useful AI assistant, but says the 25 USD per month entry price makes it too expensive to learn on.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/n8n/reviews/n8n-review-11990409",
-      "listingUrl": "https://www.g2.com/products/n8n/reviews/n8n-review-11990409",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "n8n-review-11313269",
-      "companyId": "n8n",
-      "company": "n8n",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2025-06-19",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Product Good; Everything Else Bad",
-      "titleI18n": [
-        "Product Good; Everything Else Bad",
-        "제품은 좋지만 나머지는 최악"
-      ],
-      "summary": [
-        "A reviewer who uses n8n across backend systems says support is poor and sales has not followed up despite weeks of trying to pay for more capacity.",
-        "백엔드 전반에 n8n을 쓰는 리뷰어는 지원 품질이 나쁘고, 유료 용량을 늘리려 수 주간 연락했는데도 영업 담당자가 응답하지 않는다고 불만을 제기했다."
-      ],
-      "text": "A reviewer who uses n8n across backend systems says support is poor and sales has not followed up despite weeks of trying to pay for more capacity.",
-      "topic": "support",
-      "url": "https://www.g2.com/products/n8n/reviews/n8n-review-11313269",
-      "listingUrl": "https://www.g2.com/products/n8n/reviews/n8n-review-11313269",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "n8n-review-11816400",
-      "companyId": "n8n",
-      "company": "n8n",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2025-10-15",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Powerful platform but flawed platform",
-      "titleI18n": [
-        "Powerful platform but flawed platform",
-        "강력하지만 결함이 있는 플랫폼"
-      ],
-      "summary": [
-        "A reviewer finds n8n flexible but unstable, with workflows frequently getting stuck while the execution panel shows a code node running for hours.",
-        "리뷰어는 n8n이 유연하지만 불안정해 워크플로가 자주 멈추고, 실행 패널에는 코드 노드가 몇 시간째 실행 중으로 표시된다고 말했다."
-      ],
-      "text": "A reviewer finds n8n flexible but unstable, with workflows frequently getting stuck while the execution panel shows a code node running for hours.",
+      "text": "In Flowable 8.0.0, `POST /runtime/process-instances` returns process variables even when the request explicitly sets `\"returnVariables\": false`.",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/n8n/reviews/n8n-review-11816400",
-      "listingUrl": "https://www.g2.com/products/n8n/reviews/n8n-review-11816400",
-      "collectedAt": "2026-12-21"
+      "url": "https://github.com/flowable/flowable-engine/issues/4334",
+      "listingUrl": "https://github.com/flowable/flowable-engine/issues/4334",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "n8n-review-11085259",
-      "companyId": "n8n",
-      "company": "n8n",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2025-04-25",
+      "id": "st-be64cb574317",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-11-09",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Complexity",
+      "title": "Workflow shows different execution statuses on Temporal Web UI – Running in list view but Completed in details view",
       "titleI18n": [
-        "Complexity",
-        "복잡함"
+        "Workflow shows different execution statuses on Temporal Web UI – Running in list view but Completed in details view",
+        "Temporal Web UI에서 워크플로 실행 상태가 다르게 표시됨 – 목록에서는 Running, 상세에서는 Completed"
       ],
       "summary": [
-        "A reviewer says n8n is great for automation with hundreds of templates, but wants a more advanced AI assistant that provides actual technical code.",
-        "리뷰어는 템플릿이 많은 n8n이 자동화에 좋다고 하면서도, 실제 기술 코드를 제공하는 더 발전된 AI 어시스턴트를 원했다."
+        "We are facing an inconsistency in workflow execution status between Temporal Web UI and our application. ... when we make a GET request to retrieve the workflow status/result, the API returns Running, even though the workflow details page in Temporal Web UI clearly shows Completed.",
+        "Temporal Web UI와 우리 애플리케이션 사이에 워크플로 실행 상태 불일치가 있다. GET 요청으로 상태·결과를 조회하면 API는 Running을 반환하는데, Temporal Web UI 상세 페이지는 분명히 Completed로 표시된다."
       ],
-      "text": "A reviewer says n8n is great for automation with hundreds of templates, but wants a more advanced AI assistant that provides actual technical code.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/n8n/reviews/n8n-review-11085259",
-      "listingUrl": "https://www.g2.com/products/n8n/reviews/n8n-review-11085259",
-      "collectedAt": "2026-12-21"
-    },
-    {
-      "id": "n8n-review-11341341",
-      "companyId": "n8n",
-      "company": "n8n",
-      "platform": "G2",
-      "rating": 3,
-      "date": "2025-06-27",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "could'nt start quickly, importing json into wrkflow is broken",
-      "titleI18n": [
-        "could'nt start quickly, importing json into wrkflow is broken",
-        "빨리 시작하지 못했고 JSON 가져오기가 깨져 있음"
-      ],
-      "summary": [
-        "A reviewer likes n8n's versatility and human-in-the-loop features but says importing JSON into workflows is broken and even the AI help is weak.",
-        "리뷰어는 n8n의 다재다능함과 휴먼 인 더 루프 기능을 좋아하면서도 워크플로에 JSON을 가져오는 기능이 고장 났고 AI 도움말도 약하다고 말했다."
-      ],
-      "text": "A reviewer likes n8n's versatility and human-in-the-loop features but says importing JSON into workflows is broken and even the AI help is weak.",
+      "text": "We are facing an inconsistency in workflow execution status between Temporal Web UI and our application. ... when we make a GET request to retrieve the workflow status/result, the API returns Running, even though the workflow details page in Temporal Web UI clearly shows Completed.",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/n8n/reviews/n8n-review-11341341",
-      "listingUrl": "https://www.g2.com/products/n8n/reviews/n8n-review-11341341",
+      "url": "https://community.temporal.io/t/workflow-shows-different-execution-statuses-on-temporal-web-ui-running-in-list-view-but-completed-in-details-view/27649",
+      "listingUrl": "https://community.temporal.io/t/workflow-shows-different-execution-statuses-on-temporal-web-ui-running-in-list-view-but-completed-in-details-view/27649",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-5014c7c73ddf",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Archive showing irrelevant \"temporal-sys-worker-deployment\" workflows",
+      "titleI18n": [
+        "Archive showing irrelevant \"temporal-sys-worker-deployment\" workflows",
+        "아카이브에 관계없는 temporal-sys-worker-deployment 워크플로가 잔뜩 표시됨"
+      ],
+      "summary": [
+        "I've just enabled the archiving feature for the first time, using a filesystem-backed store. When I go to the archival page, I am seeing a very large amount of temporal-sys-worker-deployment and temporal-sys-worker-deployment-version workflows.",
+        "파일시스템 저장소로 아카이빙 기능을 처음 켜 봤다. 아카이브 페이지에 들어가니 temporal-sys-worker-deployment와 temporal-sys-worker-deployment-version 워크플로가 엄청나게 많이 보인다."
+      ],
+      "text": "I've just enabled the archiving feature for the first time, using a filesystem-backed store. When I go to the archival page, I am seeing a very large amount of temporal-sys-worker-deployment and temporal-sys-worker-deployment-version workflows.",
+      "topic": "reliability",
+      "url": "https://community.temporal.io/t/archive-showing-irrelevant-temporal-sys-worker-deployment-workflows/19877",
+      "listingUrl": "https://community.temporal.io/t/archive-showing-irrelevant-temporal-sys-worker-deployment-workflows/19877",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "temporal-cloud-review-13832273",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Reliable Workflow Management with Less Complexity",
+      "titleI18n": [
+        "Reliable Workflow Management with Less Complexity",
+        "복잡도를 줄인 신뢰할 수 있는 워크플로 관리"
+      ],
+      "summary": [
+        "A reviewer values how Temporal Cloud handles workflows that must survive failures but says understanding activities, retries and failures takes time for newcomers.",
+        "리뷰어는 장애를 견디는 워크플로를 Temporal Cloud가 처리하는 방식을 높이 평가하면서도, 초심자에게는 액티비티·재시도·실패 구조를 이해하는 데 시간이 걸린다고 말했다."
+      ],
+      "text": "A reviewer values how Temporal Cloud handles workflows that must survive failures but says understanding activities, retries and failures takes time for newcomers.",
+      "topic": "onboarding",
+      "url": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832273",
+      "listingUrl": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832273",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "temporal-cloud-review-13832800",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Resilient Workflow Recovery and Clear Execution History in Temporal Cloud",
+      "titleI18n": [
+        "Resilient Workflow Recovery and Clear Execution History in Temporal Cloud",
+        "Temporal Cloud의 복원력 있는 워크플로 복구와 명확한 실행 이력"
+      ],
+      "summary": [
+        "A reviewer values workflow recovery and execution history but says scoping workflows and debugging large workflows could be easier.",
+        "리뷰어는 워크플로 복구와 실행 이력을 높이 평가하면서도 워크플로 범위를 정하거나 큰 워크플로를 디버깅하는 일이 더 쉬워지면 좋겠다고 했다."
+      ],
+      "text": "A reviewer values workflow recovery and execution history but says scoping workflows and debugging large workflows could be easier.",
+      "topic": "other",
+      "url": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832800",
+      "listingUrl": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832800",
       "collectedAt": "2026-12-21"
     },
     {
@@ -1904,53 +1079,228 @@
       "collectedAt": "2026-12-21"
     },
     {
-      "id": "temporal-cloud-review-13832273",
+      "id": "st-981136fca8df",
       "companyId": "temporal",
       "company": "Temporal",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2026-10-21",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-10-07",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Reliable Workflow Management with Less Complexity",
+      "title": "\"no usable DB connections found after introducing cpu/ memory limit in temporal-server pod\"",
       "titleI18n": [
-        "Reliable Workflow Management with Less Complexity",
-        "복잡도를 줄인 신뢰할 수 있는 워크플로 관리"
+        "\"no usable DB connections found after introducing cpu/ memory limit in temporal-server pod\"",
+        "temporal-server 파드에 CPU·메모리 제한을 걸자 \"no usable DB connections found\" 오류 발생"
       ],
       "summary": [
-        "A reviewer values how Temporal Cloud handles workflows that must survive failures but says understanding activities, retries and failures takes time for newcomers.",
-        "리뷰어는 장애를 견디는 워크플로를 Temporal Cloud가 처리하는 방식을 높이 평가하면서도, 초심자에게는 액티비티·재시도·실패 구조를 이해하는 데 시간이 걸린다고 말했다."
+        "As part of cost optimization initiatives, we were trying to set some cpu/memory limits for our temporal pods in dev environment. ... After the resource configs were introduced we started seeing \"no usable DB connections found...\"",
+        "비용 최적화 차원에서 dev 환경 temporal 파드에 CPU·메모리 제한을 걸었더니, 리소스 설정 이후부터 \"no usable DB connections found\" 오류가 나타나기 시작했다."
       ],
-      "text": "A reviewer values how Temporal Cloud handles workflows that must survive failures but says understanding activities, retries and failures takes time for newcomers.",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832273",
-      "listingUrl": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832273",
-      "collectedAt": "2026-12-21"
+      "text": "As part of cost optimization initiatives, we were trying to set some cpu/memory limits for our temporal pods in dev environment. ... After the resource configs were introduced we started seeing \"no usable DB connections found...\"",
+      "topic": "reliability",
+      "url": "https://community.temporal.io/t/no-usable-db-connections-found-after-introducing-cpu-memory-limit-in-temporal-server-pods/19838",
+      "listingUrl": "https://community.temporal.io/t/no-usable-db-connections-found-after-introducing-cpu-memory-limit-in-temporal-server-pods/19838",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "temporal-cloud-review-13832800",
+      "id": "st-c8e462c98367",
       "companyId": "temporal",
       "company": "Temporal",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2026-10-21",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-09-30",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Resilient Workflow Recovery and Clear Execution History in Temporal Cloud",
+      "title": "Schedules: ScheduleWorkflowAction.VersioningOverride is stored but never applied to started workflows (v1 scheduler)",
       "titleI18n": [
-        "Resilient Workflow Recovery and Clear Execution History in Temporal Cloud",
-        "Temporal Cloud의 복원력 있는 워크플로 복구와 명확한 실행 이력"
+        "Schedules: ScheduleWorkflowAction.VersioningOverride is stored but never applied to started workflows (v1 scheduler)",
+        "스케줄: ScheduleWorkflowAction.VersioningOverride가 저장되지만 시작된 워크플로에 적용되지 않음"
       ],
       "summary": [
-        "A reviewer values workflow recovery and execution history but says scoping workflows and debugging large workflows could be easier.",
-        "리뷰어는 워크플로 복구와 실행 이력을 높이 평가하면서도 워크플로 범위를 정하거나 큰 워크플로를 디버깅하는 일이 더 쉬워지면 좋겠다고 했다."
+        "The override is accepted, persisted and readable back via DescribeSchedule, but it is never applied to the workflows the Schedule starts.",
+        "이 override는 DescribeSchedule로 다시 읽을 수 있을 만큼 저장되지만, 스케줄이 시작하는 워크플로에는 전혀 적용되지 않는다."
       ],
-      "text": "A reviewer values workflow recovery and execution history but says scoping workflows and debugging large workflows could be easier.",
-      "topic": "other",
-      "url": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832800",
-      "listingUrl": "https://www.g2.com/products/temporal-cloud/reviews/temporal-cloud-review-13832800",
+      "text": "The override is accepted, persisted and readable back via DescribeSchedule, but it is never applied to the workflows the Schedule starts.",
+      "topic": "reliability",
+      "url": "https://community.temporal.io/t/schedules-scheduleworkflowaction-versioningoverride-is-stored-but-never-applied-to-started-workflows-v1-scheduler/19831",
+      "listingUrl": "https://community.temporal.io/t/schedules-scheduleworkflowaction-versioningoverride-is-stored-but-never-applied-to-started-workflows-v1-scheduler/19831",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-2a6449a07eef",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "Temporal Community Forum",
+      "rating": 1,
+      "date": "2026-09-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Safe way to clean up 32M orphan visibility rows left by #9784 (1.25.2, MySQL)",
+      "titleI18n": [
+        "Safe way to clean up 32M orphan visibility rows left by #9784 (1.25.2, MySQL)",
+        "#9784가 남긴 3,200만 개의 고아 가시성(visibility) 행을 안전하게 정리하는 방법 (1.25.2, MySQL)"
+      ],
+      "summary": [
+        "We hit #9784 — DeleteFromVisibility in the MySQL plugin opens a transaction with db.BeginTxx() but runs its DELETE statements on the pool, so each delete needs two connections at once and the pool deadlocks. Every VisibilityTaskDeleteExecution fails with context deadline exceeded ...",
+        "#9784 버그를 맞았다. MySQL 플러그인의 DeleteFromVisibility가 트랜잭션을 열면서 DELETE는 풀에서 실행해, 삭제마다 연결이 두 개씩 필요해져 풀이 교착된다. 모든 VisibilityTaskDeleteExecution이 context deadline exceeded로 실패한다."
+      ],
+      "text": "We hit #9784 — DeleteFromVisibility in the MySQL plugin opens a transaction with db.BeginTxx() but runs its DELETE statements on the pool, so each delete needs two connections at once and the pool deadlocks. Every VisibilityTaskDeleteExecution fails with context deadline exceeded ...",
+      "topic": "reliability",
+      "url": "https://community.temporal.io/t/safe-way-to-clean-up-32m-orphan-visibility-rows-left-by-9784-1-25-2-mysql/19811",
+      "listingUrl": "https://community.temporal.io/t/safe-way-to-clean-up-32m-orphan-visibility-rows-left-by-9784-1-25-2-mysql/19811",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-9724401bd705",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible experience.",
+      "titleI18n": [
+        "Terrible experience.",
+        "최악의 경험"
+      ],
+      "summary": [
+        "Terrible experience. Any action is paid (even ask how the system will consume token, you pay with token). The customer service is totally useless, no solution or valuable documentation given.",
+        "최악이다. 모든 게 유료다(시스템이 토큰을 어떻게 소모하는지 물어봐도 토큰을 내야 한다). 고객 서비스는 완전 무용지물이고 해결책도 제대로 된 문서도 없다."
+      ],
+      "text": "Terrible experience. Any action is paid (even ask how the system will consume token, you pay with token). The customer service is totally useless, no solution or valuable documentation given.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ab288ab58e5e2d35cc90c4f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab288ab58e5e2d35cc90c4f",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-47351f804cab",
+      "companyId": "flowable",
+      "company": "Flowable",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-09-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "[SECURITY] Deserialization RCE via CMMN REST PlanItemInstance variable endpoint with type=serializable (CWE-502, CVSS 8.1)",
+      "titleI18n": [
+        "[SECURITY] Deserialization RCE via CMMN REST PlanItemInstance variable endpoint with type=serializable (CWE-502, CVSS 8.1)",
+        "[보안] CMMN REST PlanItemInstance 변수 엔드포인트의 type=serializable 역직렬화 RCE (CWE-502, CVSS 8.1)"
+      ],
+      "summary": [
+        "The Flowable CMMN REST module's `PlanItemInstanceVariableCollectionResource.createPlanItemInstanceVariable()` endpoint allows uploading files via multipart/form-data to create plan item instance variables.",
+        "Flowable CMMN REST 모듈의 PlanItemInstanceVariableCollectionResource.createPlanItemInstanceVariable() 엔드포인트는 multipart/form-data로 파일을 업로드해 플랜 아이템 인스턴스 변수를 만들 수 있다. 여기에 serializable 타입이 들어오면 역직렬화가 일어나 RCE로 이어진다."
+      ],
+      "text": "The Flowable CMMN REST module's `PlanItemInstanceVariableCollectionResource.createPlanItemInstanceVariable()` endpoint allows uploading files via multipart/form-data to create plan item instance variables.",
+      "topic": "trust",
+      "url": "https://github.com/flowable/flowable-engine/issues/4280",
+      "listingUrl": "https://github.com/flowable/flowable-engine/issues/4280",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-6c9fe1f5802e",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-09-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "When do Docker images for recent releases get published?",
+      "titleI18n": [
+        "When do Docker images for recent releases get published?",
+        "최근 릴리스의 도커 이미지는 언제 게시되나요?"
+      ],
+      "summary": [
+        "I'm noting some releases from last week that aren't yet available on Docker Hub. When do those generally get built and published?",
+        "지난주 릴리스 중 일부가 아직 Docker Hub에 없다. 보통 언제 빌드되어 게시되나요?"
+      ],
+      "text": "I'm noting some releases from last week that aren't yet available on Docker Hub. When do those generally get built and published?",
+      "topic": "onboarding",
+      "url": "https://community.temporal.io/t/when-do-docker-images-for-recent-releases-get-published/19802",
+      "listingUrl": "https://community.temporal.io/t/when-do-docker-images-for-recent-releases-get-published/19802",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-ee15a5ca71f5",
+      "companyId": "n8n",
+      "company": "n8n",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Lost access to my n8n cloud workspace…",
+      "titleI18n": [
+        "Lost access to my n8n cloud workspace…",
+        "n8n 클라우드 워크스페이스 접근 권한을 잃었습니다"
+      ],
+      "summary": [
+        "I accidentally registered my n8n cloud trial using a temporary email that later expired. I contacted support with my instance URL and correct password as proof that I was the owner, but after more than a week of back-and-forth emails (one reply per day), the support team told me there was nothing they could do.",
+        "n8n 클라우드 체험판을 임시 이메일로 가입했는데 그 이메일이 나중에 만료됐다. 인스턴스 URL과 비밀번호로 소유자임을 증명하며 지원팀에 연락했지만, 하루 한 통씩 일주일 넘게 주고받은 끝에 지원팀은 할 수 있는 게 없다고 했다."
+      ],
+      "text": "I accidentally registered my n8n cloud trial using a temporary email that later expired. I contacted support with my instance URL and correct password as proof that I was the owner, but after more than a week of back-and-forth emails (one reply per day), the support team told me there was nothing they could do.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aac626ecc3e50b6b0b49a45",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aac626ecc3e50b6b0b49a45",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-d7b09dfaf604",
+      "companyId": "temporal",
+      "company": "Temporal",
+      "platform": "Temporal Community Forum",
+      "rating": 2,
+      "date": "2026-08-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "An error occurred when creating temporal worker deployment",
+      "titleI18n": [
+        "An error occurred when creating temporal worker deployment",
+        "temporal worker deployment를 생성할 때 오류 발생"
+      ],
+      "summary": [
+        "Hi all, I am having issue in creating temporal worker deployment. ... Does anyone else face this issue before? Your help is appreciated.",
+        "안녕하세요, temporal worker deployment 생성 중 문제를 겪고 있습니다. 다른 분들도 이런 문제를 겪어 보셨나요? 도움 부탁드립니다."
+      ],
+      "text": "Hi all, I am having issue in creating temporal worker deployment. ... Does anyone else face this issue before? Your help is appreciated.",
+      "topic": "reliability",
+      "url": "https://community.temporal.io/t/an-error-occurred-when-creating-temporal-worker-deployment/19793",
+      "listingUrl": "https://community.temporal.io/t/an-error-occurred-when-creating-temporal-worker-deployment/19793",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "appian-review-12913672",
+      "companyId": "appian",
+      "company": "Appian",
+      "platform": "G2",
+      "rating": 3,
+      "date": "2026-07-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good for Automation, Needs Better Affordability and UI Enhancements",
+      "titleI18n": [
+        "Good for Automation, Needs Better Affordability and UI Enhancements",
+        "자동화에는 좋지만 가격과 UI 개선 필요"
+      ],
+      "summary": [
+        "A reviewer likes Appian's reusable components but says the high price mainly targets large enterprises and the UI and components need modernizing.",
+        "리뷰어는 Appian의 재사용 컴포넌트를 좋아하면서도 높은 가격 때문에 대기업 위주이며 UI와 컴포넌트가 구식이라고 평가했다."
+      ],
+      "text": "A reviewer likes Appian's reusable components but says the high price mainly targets large enterprises and the UI and components need modernizing.",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/appian/reviews/appian-review-12913672",
+      "listingUrl": "https://www.g2.com/products/appian/reviews/appian-review-12913672",
       "collectedAt": "2026-12-21"
     }
   ],
@@ -2071,13 +1421,10 @@
     "checkedAt": "2026-12-21",
     "pages": [],
     "counts": {
-      "appian": 5,
-      "pega": 5,
-      "uipath": 5,
-      "bizagi": 4,
-      "flowable": 4,
-      "n8n": 5,
-      "temporal": 5
+      "n8n": 10,
+      "temporal": 15,
+      "flowable": 5,
+      "appian": 1
     }
   },
   "brandLogos": {

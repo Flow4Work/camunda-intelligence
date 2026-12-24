@@ -109,339 +109,73 @@
   ],
   "reviews": [
     {
-      "id": "g2-camunda-8820561",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
-      "rating": 5,
-      "titleI18n": [
-        "One of the best and top-rated orchestration platforms in the industry",
-        "업계 최고 수준의 오케스트레이션 플랫폼 중 하나"
-      ],
-      "summary": [
-        "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
-        "컨설턴트는 Camunda 8의 간편해진 온보딩과 AI 대응 아키텍처를 높이 평가하면서도 하위 호환성 문제, AWS·Azure·OpenShift 전반의 인프라 업그레이드 지원 부족, 지원 SLA 개선 여지를 지적했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11325994",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11325994",
-      "rating": 5,
-      "titleI18n": [
-        "Good for simple work",
-        "간단한 작업에는 좋음"
-      ],
-      "summary": [
-        "A consultant finds the web version easy and steadily improving but wants a pricing tier between free and Enterprise, and reports BPMN import errors and trouble handling large models.",
-        "컨설턴트는 웹 버전이 편리하고 계속 개선되고 있다고 보지만, 무료와 엔터프라이즈 사이의 요금제가 없고 BPMN 가져오기 오류와 대용량 모델 처리 문제가 있다고 전했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-13762099",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
-      "rating": 5,
-      "titleI18n": [
-        "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
-        "Camunda 8: 복잡한 엔터프라이즈 프로세스를 위한 현대적·클라우드 네이티브 오케스트레이션"
-      ],
-      "summary": [
-        "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
-        "대출 시스템 관리자는 Camunda 8을 BPMN·Zeebe 기반의 성숙한 크로스 시스템 오케스트레이션 플랫폼으로 평가하면서도, Camunda 7에서의 마이그레이션에는 계획과 Kubernetes·DevOps 역량이 필요하다고 말했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8680285",
+      "id": "st-d38b4a0d2565",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
-      "rating": 5,
-      "titleI18n": [
-        "Camunda for Business Process Modelling",
-        "비즈니스 프로세스 모델링을 위한 Camunda"
-      ],
-      "summary": [
-        "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
-        "아키텍트는 Zeebe 기반 Camunda 8로 전환 후 높은 부하에서도 일관된 성능을 얻었다고 하면서, 네이티브 리전 간 복제가 없어 리전 장애 시 오케스트레이션 요청이 멈출 수 있다고 지적했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-12950900",
-      "topic": "value",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-12950900",
-      "rating": 5,
-      "titleI18n": [
-        "From Automation to Business Value",
-        "자동화에서 비즈니스 가치로"
-      ],
-      "summary": [
-        "A PM values Camunda's ability to orchestrate people, systems and AI in one governed process, but says new customers need significant expertise and wants more adoption, process-intelligence and AI-governance capabilities.",
-        "PM은 사람·시스템·AI를 하나의 거버넌스 프로세스로 오케스트레이션하는 역량을 높이 평가하면서도, 신규 고객에게 상당한 전문성이 필요하며 도입·프로세스 인텔리전스·AI 거버넌스 기능이 더 필요하다고 말했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8584743",
-      "topic": "other",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
-      "rating": 4,
-      "titleI18n": [
-        "Using Camunda for back office, enterprise approval workflow processes",
-        "백오피스·기업 승인 워크플로 프로세스에 Camunda 활용"
-      ],
-      "summary": [
-        "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
-        "리뷰어는 Camunda 8의 공유 서버 아키텍처가 워크플로 관리를 중앙화해 준다고 평가했지만, Camunda 7 임베디드 컴포넌트와 BPMN 파일을 자동 변환하고 데이터베이스를 이전하는 도구가 더 필요하다고 했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8313422",
-      "topic": "other",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8313422",
-      "rating": 4,
-      "titleI18n": [
-        "Good and Bad things about Camunda",
-        "Camunda의 장점과 단점"
-      ],
-      "summary": [
-        "A reviewer likes the flow designer and sees AI adding value, but wants AI to pinpoint where a flow is stuck and suggest how to move it forward manually.",
-        "리뷰어는 플로 디자이너를 좋아하고 AI가 주는 가치를 인정하면서도, 플로가 막힌 지점을 AI가 짚어 주고 수동으로 진행할 방법을 제안해 주길 바랐다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8446169",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
-      "rating": 5,
-      "titleI18n": [
-        "Rules Engine Simplification",
-        "룰 엔진 단순화"
-      ],
-      "summary": [
-        "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
-        "선임 소프트웨어 엔지니어는 업무에서는 유사한 내장 제품을 쓰면서도 개인 프로젝트에는 오픈소스 Camunda를 계속 쓰며, 커뮤니티 지원과 문서가 더 개선되길 바랐다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8025879",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8025879",
-      "rating": 4,
-      "titleI18n": [
-        "Camunda is an excellent tool for orchestrating processes involving multiple applications.",
-        "여러 애플리케이션을 아우르는 프로세스 오케스트레이션에 뛰어난 도구"
-      ],
-      "summary": [
-        "A reviewer praises Camunda's pace of new feature releases and asks for free community hosting to return so open-source projects can try it first.",
-        "리뷰어는 빠른 신기능 출시를 칭찬하면서, 오픈소스 프로젝트가 먼저 써 볼 수 있도록 무료 커뮤니티 호스팅을 되살려 달라고 요청했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-5262989",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-5262989",
-      "rating": 3,
-      "titleI18n": [
-        "Powerful but less intuitive tool",
-        "강력하지만 직관적이지 않은 도구"
-      ],
-      "summary": [
-        "A reviewer sees little UI improvement and finds it too hard to debug problems or understand the different paths through the tool.",
-        "리뷰어는 UI 개선이 거의 보이지 않았고, 문제를 디버깅하거나 여러 경로를 이해하기가 너무 어렵다고 평가했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-9926427",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-9926427",
+      "url": "https://github.com/camunda/camunda/issues/74539",
       "rating": 2,
       "titleI18n": [
-        "Powerful but not easy to use",
-        "강력하지만 쓰기 쉽지 않음"
+        "Log flood while Elasticsearch or OpenSearch is red: archiver and search client log every failure at WARN with a stack trace",
+        "Elasticsearch·OpenSearch가 red 상태일 때 로그 폭주: 실패할 때마다 전체 스택트레이스를 WARN으로 남김"
       ],
       "summary": [
-        "A founder appreciates the huge number of integrations but says it took about a week to understand the basics of Camunda.",
-        "창업자는 방대한 통합 기능을 높이 평가하면서도 Camunda의 기본을 이해하는 데 일주일가량 걸렸다고 말했다."
+        "While Elasticsearch or OpenSearch is red, two places log each failure at WARN with the full stack trace, without a rate limit.",
+        "Elasticsearch나 OpenSearch가 red 상태인 동안 두 곳에서 실패할 때마다 전체 스택트레이스와 함께 WARN 로그를, 속도 제한 없이 남긴다."
       ]
     },
     {
-      "id": "g2-camunda-11588537",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11588537",
+      "id": "st-b5718aeab193",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/camunda/issues/74512",
       "rating": 2,
       "titleI18n": [
-        "I have not used Camunda personally, but my rating is based on general industry.",
-        "직접 써 보진 않았고 업계 전반을 바탕으로 평가함"
+        "RDBMS: cursor pagination with a descending sort drops items that have no value in the sort field",
+        "RDBMS: 내림차순 정렬 커서 페이지네이션에서 정렬 필드가 비어 있는 항목이 누락됨"
       ],
       "summary": [
-        "A BI analyst who says they have not personally used Camunda rates it low, citing complex initial setup, documentation that could be more beginner-friendly and extra effort for legacy integration.",
-        "Camunda를 직접 써 보지 않았다는 BI 분석가는 복잡한 초기 설정, 초보자에게 불친절한 문서, 레거시 통합의 추가 공수를 이유로 낮은 점수를 줬다."
+        "On RDBMS, a search sorted `DESC` by a nullable field and paged with `page.after` never returns the items without a value",
+        "RDBMS에서 nullable 필드를 기준으로 DESC 정렬한 검색을 page.after로 페이징하면, 정렬 필드에 값이 없는 항목은 아예 반환되지 않는다."
       ]
     },
     {
-      "id": "g2-camunda-8256502",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8256502",
-      "rating": 3,
-      "titleI18n": [
-        "Powerful and flexible tool but require some effort to learn",
-        "강력하고 유연하지만 배움의 노력이 필요한 도구"
-      ],
-      "summary": [
-        "An investment-banking user likes the BPMN/DMN modeler but says it takes a lot of effort to learn, lacks good cloud integration and has thin documentation for distributed deployments.",
-        "투자은행 사용자는 BPMN·DMN 모델러를 좋아하지만 배우는 데 많은 노력이 들고, 클라우드 통합이 부족하며 분산 배포 관련 문서가 빈약하다고 말했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11779481",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11779481",
-      "rating": 3,
-      "titleI18n": [
-        "Good orchestration software",
-        "괜찮은 오케스트레이션 소프트웨어"
-      ],
-      "summary": [
-        "A reviewer calls it good orchestration software but says upgrading is expensive and cumbersome.",
-        "리뷰어는 오케스트레이션 소프트웨어로는 괜찮지만 업그레이드가 비싸고 번거롭다고 평가했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-4790063",
+      "id": "st-84990bcf44b2",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-4790063",
-      "rating": 4,
+      "url": "https://github.com/camunda/camunda/issues/74495",
+      "rating": 2,
       "titleI18n": [
-        "My 2 year with camunda bpm",
-        "Camunda BPM을 2년간 써 본 경험"
+        "Engine processes job activation commands whose request has already timed out",
+        "요청이 이미 타임아웃된 잡 액티베이션 명령도 엔진이 계속 처리함"
       ],
       "summary": [
-        "A two-year user liked the descriptive logs, custom process design and easy integration with SSIS, CRM and Swagger, but found it sometimes slow and weaker with other API environments.",
-        "2년간 사용한 리뷰어는 상세한 로그, 맞춤 프로세스 설계, SSIS·CRM·Swagger와의 손쉬운 통합을 좋아했지만 가끔 느리고 다른 API 개발 환경에서는 아쉬웠다고 했다."
+        "A command carries no deadline. Once the gateway has sent it, the broker writes it to the log and the engine processes it, whether or not the client is still waiting for the answer.",
+        "명령에는 데드라인이 없다. 게이트웨이가 한 번 보내면 브로커가 로그에 기록하고, 클라이언트가 아직 응답을 기다리는지와 무관하게 엔진이 그대로 처리한다."
       ]
     },
     {
-      "id": "g2-camunda-4829340",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-4829340",
-      "rating": 4,
-      "titleI18n": [
-        "Camunda user experience",
-        "Camunda 사용 경험"
-      ],
-      "summary": [
-        "A reviewer values automation of complex workflows and easy integration but says community support is limited and adoption is not widespread.",
-        "리뷰어는 복잡한 워크플로 자동화와 쉬운 통합을 높이 평가하면서도 커뮤니티 지원이 적고 사용 저변이 넓지 않다고 말했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8043674",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8043674",
-      "rating": 4,
-      "titleI18n": [
-        "It's all about Workflows",
-        "핵심은 워크플로"
-      ],
-      "summary": [
-        "A reviewer finds it easy to create workflows and integrate REST APIs or microservices, but says making changes and monitoring can become too complex.",
-        "리뷰어는 워크플로 생성과 REST API·마이크로서비스 연동이 쉽다고 평가하면서도 변경과 모니터링이 지나치게 복잡해질 수 있다고 했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8027742",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8027742",
-      "rating": 4,
-      "titleI18n": [
-        "Camunda is a great generic tool for process orchestration",
-        "프로세스 오케스트레이션을 위한 훌륭한 범용 도구"
-      ],
-      "summary": [
-        "A reviewer describes Camunda as a stable, well-documented generic solution, though its usage can get complex and may need support.",
-        "리뷰어는 Camunda를 안정적이고 문서가 잘된 범용 솔루션으로 보면서도, 사용이 복잡해질 수 있고 지원이 필요할 수 있다고 했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-8245483",
+      "id": "st-d369f36b35d8",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8245483",
-      "rating": 4,
+      "url": "https://github.com/camunda/camunda/issues/74492",
+      "rating": 2,
       "titleI18n": [
-        "Camunda Review",
-        "Camunda 리뷰"
+        "Oversized RocksDB Bloom filters cause block cache thrashing and severe point lookup latency",
+        "비대해진 RocksDB 블룸 필터가 블록 캐시 스래싱과 심각한 포인트 조회 지연을 유발"
       ],
       "summary": [
-        "A reviewer likes that the workflow mechanism tracks statuses but sometimes finds it very difficult to track issues or errors.",
-        "리뷰어는 워크플로 메커니즘이 상태를 추적해 주는 점을 좋아하면서도 이슈나 오류를 추적하기가 매우 어려울 때가 있다고 했다."
+        "Zeebe splits the RocksDB block cache into 256 shards regardless of the memory budget. When an SST file's Bloom filter exceeds the capacity of a single shard, RocksDB can repeatedly reload it on point lookups even if the cache has plenty of free space.",
+        "Zeebe는 메모리 예산과 무관하게 RocksDB 블록 캐시를 256개 샤드로 나눈다. SST 파일의 블룸 필터가 샤드 하나의 용량을 넘으면, 캐시에 여유가 있어도 포인트 조회 때마다 이를 반복해서 다시 불러온다."
       ]
     },
     {
-      "id": "g2-camunda-8771394",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8771394",
-      "rating": 4,
+      "id": "st-bac392ec96bf",
+      "topic": "reliability",
+      "url": "https://github.com/camunda/connectors/issues/11630",
+      "rating": 2,
       "titleI18n": [
-        "Great BPMN framework",
-        "훌륭한 BPMN 프레임워크"
+        "embeddings-vector-database: Azure Cosmos DB NoSQL embed stalls on SaaS 8.8",
+        "embeddings-vector-database: SaaS 8.8에서 Azure Cosmos DB NoSQL 임베드 작업이 멈춤"
       ],
       "summary": [
-        "A reviewer likes the easy development and flexible customisation and only dislikes the self-managed setup for Camunda 8.",
-        "리뷰어는 쉬운 개발과 유연한 커스터마이징을 좋아하고, Camunda 8의 자체 관리형 설치만 아쉽다고 했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11173051",
-      "topic": "support",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11173051",
-      "rating": 4,
-      "titleI18n": [
-        "Camunda Con 2025",
-        "CamundaCon 2025"
-      ],
-      "summary": [
-        "A CamundaCon 2025 attendee thanks the team for the event but notes that not all questions were answered.",
-        "CamundaCon 2025 참석자는 행사에 감사하면서도 모든 질문에 답을 얻지는 못했다고 전했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11168162",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168162",
-      "rating": 4,
-      "titleI18n": [
-        "process orchestration ++",
-        "프로세스 오케스트레이션 ++"
-      ],
-      "summary": [
-        "A reviewer likes the different deployment models and connectors to various systems but found getting started and getting up to speed challenging.",
-        "리뷰어는 다양한 배포 모델과 여러 시스템 커넥터를 좋아하면서도 시작하고 적응하는 과정이 어려웠다고 말했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11168172",
-      "topic": "onboarding",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168172",
-      "rating": 4,
-      "titleI18n": [
-        "Great orchistrator",
-        "훌륭한 오케스트레이터"
-      ],
-      "summary": [
-        "A reviewer considers it a good business orchestration tool but says self-managed setup on OpenShift takes some time.",
-        "리뷰어는 비즈니스 오케스트레이션 도구로 좋다고 보면서도 OpenShift에서의 자체 관리형 설치는 시간이 걸린다고 했다."
-      ]
-    },
-    {
-      "id": "g2-camunda-11168186",
-      "topic": "value",
-      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11168186",
-      "rating": 4,
-      "titleI18n": [
-        "Flexible and powerful",
-        "유연하고 강력함"
-      ],
-      "summary": [
-        "A reviewer finds it very flexible and simple to implement use cases, and easy to integrate while exploring different use cases.",
-        "리뷰어는 매우 유연하고 유스케이스 구현이 간단하며 다양한 유스케이스를 살펴보는 동안 통합도 쉽다고 평가했다."
+        "On Camunda 8.8 Software as a Service (SaaS), the `embeddings-vector-database` connector stalls indefinitely during `embedDocumentOperation` when it writes to `azureCosmosDbNoSqlStore` with `openAiModelProvider`. The job stays `ACTIVE` with no Operate incidents.",
+        "Camunda 8.8 SaaS에서 embeddings-vector-database 커넥터가 openAiModelProvider로 azureCosmosDbNoSqlStore에 쓰는 embedDocumentOperation 단계에서 무한정 멈춘다. 잡은 ACTIVE로 남고 Operate 인시던트도 생기지 않는다."
       ]
     },
     {
@@ -459,185 +193,129 @@
       ]
     },
     {
-      "id": "capterra-josep-20221205",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
+      "id": "g2-camunda-11325994",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-11325994",
       "rating": 5,
       "titleI18n": [
-        "Camunda, an excellent solution for business automation, standardization and process improvement.",
-        "비즈니스 자동화·표준화·프로세스 개선을 위한 뛰어난 솔루션"
+        "Good for simple work",
+        "간단한 작업에는 좋음"
       ],
       "summary": [
-        "A business change manager highlights the flexible BPMN/DMN framework, a modeler that cuts development time and broad integration options.",
-        "비즈니스 체인지 매니저는 유연한 BPMN·DMN 프레임워크와 개발 시간을 줄여 주는 모델러, 폭넓은 통합 옵션을 강점으로 꼽았다."
+        "A consultant finds the web version easy and steadily improving but wants a pricing tier between free and Enterprise, and reports BPMN import errors and trouble handling large models.",
+        "컨설턴트는 웹 버전이 편리하고 계속 개선되고 있다고 보지만, 무료와 엔터프라이즈 사이의 요금제가 없고 BPMN 가져오기 오류와 대용량 모델 처리 문제가 있다고 전했다."
       ]
     },
     {
-      "id": "capterra-gabrielc-20231120",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
+      "id": "g2-camunda-8313422",
+      "topic": "other",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8313422",
       "rating": 4,
       "titleI18n": [
-        "Very expensive tool specifically built for JAVA ecosystems",
-        "JAVA 생태계에 특화된 매우 비싼 도구"
+        "Good and Bad things about Camunda",
+        "Camunda의 장점과 단점"
       ],
       "summary": [
-        "A full-stack developer liked the modeler, BPMN standard support and Operate/Cockpit visibility, but calls the roughly 50k USD/year price prohibitive and says the free edition lacks Operate, which made them drop the project.",
-        "풀스택 개발자는 모델러와 BPMN 표준 지원, Operate·Cockpit의 가시성을 좋아했지만 연 5만 달러 수준의 가격이 부담스럽고 무료 버전에 Operate가 없어 프로젝트를 접어야 했다고 말했다."
+        "A reviewer likes the flow designer and sees AI adding value, but wants AI to pinpoint where a flow is stuck and suggest how to move it forward manually.",
+        "리뷰어는 플로 디자이너를 좋아하고 AI가 주는 가치를 인정하면서도, 플로가 막힌 지점을 AI가 짚어 주고 수동으로 진행할 방법을 제안해 주길 바랐다."
       ]
     },
     {
-      "id": "capterra-ceo-20241128",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 5,
-      "titleI18n": [
-        "10 years+ experience using Camunda as process orchestration engine",
-        "프로세스 오케스트레이션 엔진으로 10년 이상 써 온 Camunda"
-      ],
-      "summary": [
-        "A CEO with 10+ years of Camunda experience praises its stable, reliable engine and freely available documentation, noting Camunda 8 has largely closed the feature gap with Camunda 7 by version 8.6.",
-        "Camunda를 10년 넘게 써 온 CEO는 안정적이고 신뢰할 수 있는 엔진과 무료 공개 문서를 칭찬하며, Camunda 8이 8.6 버전에서 Camunda 7과의 기능 격차를 거의 따라잡았다고 평했다."
-      ]
-    },
-    {
-      "id": "capterra-manuelg-20240502",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 5,
-      "titleI18n": [
-        "Camunda is the best BPM in the market right now!",
-        "지금 시장에서 최고의 BPM"
-      ],
-      "summary": [
-        "A software engineer praises Camunda's versatility, scalability and community support, while noting an initial learning curve and that some advanced features are enterprise-only.",
-        "소프트웨어 엔지니어는 Camunda의 다재다능함과 확장성, 커뮤니티 지원을 칭찬하면서도 초기 학습 곡선과 일부 고급 기능이 엔터프라이즈 전용인 점을 언급했다."
-      ]
-    },
-    {
-      "id": "capterra-bogdann-20170517",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 5,
-      "titleI18n": [
-        "best open source process engine",
-        "최고의 오픈소스 프로세스 엔진"
-      ],
-      "summary": [
-        "A chief business architect calls it a lightweight, fast engine with strong BPMN/DMN/CMMN compliance and a great free modeler, though it is developer-oriented and not aimed at low-code business users.",
-        "최고 비즈니스 아키텍트는 BPMN·DMN·CMMN 호환성과 뛰어난 무료 모델러를 갖춘 가볍고 빠른 엔진이라고 평하면서, 개발자 중심이라 로우코드를 기대하는 일반 업무 사용자에게는 맞지 않는다고 덧붙였다."
-      ]
-    },
-    {
-      "id": "capterra-mktops-20240213",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 5,
-      "titleI18n": [
-        "The Industry standard BPMN platform",
-        "업계 표준 BPMN 플랫폼"
-      ],
-      "summary": [
-        "A marketing operations manager praises BPMN workflow design that scales for any business size but says the learning curve is significant even for seasoned specialists and hiring Camunda experts is expensive.",
-        "마케팅 운영 매니저는 어떤 규모의 비즈니스로도 확장되는 BPMN 워크플로 설계를 칭찬하면서도, 숙련된 전문가에게도 학습 곡선이 크고 Camunda 전문가 채용 비용이 비싸다고 말했다."
-      ]
-    },
-    {
-      "id": "capterra-sonjas-20240913",
+      "id": "g2-camunda-8820561",
       "topic": "support",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 2,
-      "titleI18n": [
-        "Vertrieb: \"6\" setzen!",
-        "영업: '6점'을 주고 싶다!"
-      ],
-      "summary": [
-        "A CEO who tried the free version says the sales and customer service experience was underground, leaving questions unanswered unless she shared her project publicly in the community.",
-        "무료 버전을 체험한 CEO는 영업·고객 서비스 경험이 최악이었고, 프로젝트를 공개 커뮤니티에 공유하지 않으면 질문에 답을 받지 못했다고 비판했다."
-      ]
-    },
-    {
-      "id": "capterra-ronw-20210422",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 4,
-      "titleI18n": [
-        "Simple BPMN Workflow builder at the right price.",
-        "적당한 가격의 간단한 BPMN 워크플로 빌더"
-      ],
-      "summary": [
-        "A business applications manager values that it is free and simple for swim-lane workflows, but misses the ability to link workflow documents and choose fonts.",
-        "비즈니스 애플리케이션 매니저는 무료이면서 스윔레인 워크플로를 만들기 간단하다는 점을 높이 평가하면서도, 워크플로 문서 연결과 글꼴 선택 기능이 없다고 아쉬워했다."
-      ]
-    },
-    {
-      "id": "capterra-micheleg-20230214",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/145407/Camunda/reviews/",
-      "rating": 4,
-      "titleI18n": [
-        "günstiges Tool in der Gratisversion",
-        "무료 버전도 쓸 만한 저렴한 도구"
-      ],
-      "summary": [
-        "A service practice manager finds it self-explanatory and easy for sharing processes with others, but notes that not all features are included in the free version.",
-        "서비스 실무 매니저는 설명이 직관적이고 프로세스 공유가 쉽다고 평가하면서, 무료 버전에는 모든 기능이 포함되지 않는다고 언급했다."
-      ]
-    },
-    {
-      "id": "trustradius-animesh-20230412",
-      "topic": "support",
-      "url": "https://www.trustradius.com/reviews/camunda-platform-2023-04-10-06-11-55",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8820561",
       "rating": 5,
       "titleI18n": [
-        "Pros and Cons of Camunda Platform",
-        "Camunda Platform의 장단점"
+        "One of the best and top-rated orchestration platforms in the industry",
+        "업계 최고 수준의 오케스트레이션 플랫폼 중 하나"
       ],
       "summary": [
-        "An athenahealth engineer praises workflow visibility, incident tracking and microservice integration, but says documentation is daunting for beginners, version migrations are hard and heap-memory issues can leave processes stuck (rated 9 out of 10 on TrustRadius).",
-        "athenahealth 엔지니어는 워크플로 가시성과 인시던트 추적, 마이크로서비스 통합을 칭찬하면서도 초보자에게 문서가 어렵고 버전 간 마이그레이션이 힘들며 힙 메모리 문제로 프로세스가 멈출 수 있다고 했다(TrustRadius 10점 만점에 9점)."
+        "A consultant praises Camunda 8's simplified onboarding and AI-ready architecture but flags backward-compatibility gaps, harder infrastructure upgrades across AWS, Azure and OpenShift, and room to improve support SLAs.",
+        "컨설턴트는 Camunda 8의 간편해진 온보딩과 AI 대응 아키텍처를 높이 평가하면서도 하위 호환성 문제, AWS·Azure·OpenShift 전반의 인프라 업그레이드 지원 부족, 지원 SLA 개선 여지를 지적했다."
       ]
     },
     {
-      "id": "trustradius-sunny-20211220",
+      "id": "g2-camunda-8025879",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8025879",
+      "rating": 4,
+      "titleI18n": [
+        "Camunda is an excellent tool for orchestrating processes involving multiple applications.",
+        "여러 애플리케이션을 아우르는 프로세스 오케스트레이션에 뛰어난 도구"
+      ],
+      "summary": [
+        "A reviewer praises Camunda's pace of new feature releases and asks for free community hosting to return so open-source projects can try it first.",
+        "리뷰어는 빠른 신기능 출시를 칭찬하면서, 오픈소스 프로젝트가 먼저 써 볼 수 있도록 무료 커뮤니티 호스팅을 되살려 달라고 요청했다."
+      ]
+    },
+    {
+      "id": "g2-camunda-8680285",
       "topic": "reliability",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8680285",
       "rating": 5,
       "titleI18n": [
-        "Camunda Platform is the ideal solution for any type of business or automation",
-        "어떤 비즈니스·자동화에도 이상적인 솔루션"
+        "Camunda for Business Process Modelling",
+        "비즈니스 프로세스 모델링을 위한 Camunda"
       ],
       "summary": [
-        "A senior software engineer at Coditas says Camunda is very easy to integrate with an informative dashboard, but notes it did not support Java LocalDate (rated 9 out of 10).",
-        "Coditas의 선임 소프트웨어 엔지니어는 통합이 쉽고 대시보드가 유용하다고 평가하면서도 Java LocalDate를 지원하지 않는다고 지적했다(10점 만점에 9점)."
+        "An architect reports consistent high-load performance after moving to Camunda 8 with Zeebe, but notes there is no native cross-region replication, so a regional outage can leave orchestration requests stuck.",
+        "아키텍트는 Zeebe 기반 Camunda 8로 전환 후 높은 부하에서도 일관된 성능을 얻었다고 하면서, 네이티브 리전 간 복제가 없어 리전 장애 시 오케스트레이션 요청이 멈출 수 있다고 지적했다."
       ]
     },
     {
-      "id": "trustradius-scott-20200524",
-      "topic": "value",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
-      "rating": 5,
+      "id": "g2-camunda-8584743",
+      "topic": "other",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8584743",
+      "rating": 4,
       "titleI18n": [
-        "A great product to support developer's leveraging processes in their critical enterprise applications",
-        "핵심 엔터프라이즈 애플리케이션에서 프로세스를 활용하는 개발자를 위한 훌륭한 제품"
+        "Using Camunda for back office, enterprise approval workflow processes",
+        "백오피스·기업 승인 워크플로 프로세스에 Camunda 활용"
       ],
       "summary": [
-        "A BP3 founder praises the standards-based engine, open-source code, comprehensive APIs and documentation, but says Camunda expects customers to build their own UIs and is under-covered in analyst reports (rated 9 out of 10).",
-        "BP3 창업자는 표준 기반 엔진과 오픈소스 코드, 방대한 API·문서를 높이 평가하면서도 UI는 고객이 직접 만들어야 하고 애널리스트 리포트 노출이 적다고 말했다(10점 만점에 9점)."
+        "A reviewer likes that Camunda 8's shared-server architecture centralizes workflow management, but wants better tools to convert Camunda 7 embedded components and BPMN files and to migrate databases to Camunda 8.",
+        "리뷰어는 Camunda 8의 공유 서버 아키텍처가 워크플로 관리를 중앙화해 준다고 평가했지만, Camunda 7 임베디드 컴포넌트와 BPMN 파일을 자동 변환하고 데이터베이스를 이전하는 도구가 더 필요하다고 했다."
       ]
     },
     {
-      "id": "trustradius-verified-20190108",
+      "id": "g2-camunda-8446169",
+      "topic": "support",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-8446169",
+      "rating": 5,
+      "titleI18n": [
+        "Rules Engine Simplification",
+        "룰 엔진 단순화"
+      ],
+      "summary": [
+        "A senior software engineer now uses a similar built-in product at work but keeps open-source Camunda for personal projects, and asks for stronger community support and better documentation.",
+        "선임 소프트웨어 엔지니어는 업무에서는 유사한 내장 제품을 쓰면서도 개인 프로젝트에는 오픈소스 Camunda를 계속 쓰며, 커뮤니티 지원과 문서가 더 개선되길 바랐다."
+      ]
+    },
+    {
+      "id": "g2-camunda-5262989",
       "topic": "onboarding",
-      "url": "https://www.trustradius.com/products/camunda/reviews",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-5262989",
       "rating": 3,
       "titleI18n": [
-        "Capable and cost effective, but has a very high technical hurdle",
-        "유능하고 비용 효율적이지만 기술 허들이 매우 높음"
+        "Powerful but less intuitive tool",
+        "강력하지만 직관적이지 않은 도구"
       ],
       "summary": [
-        "An analyst user calls Camunda capable and cost-effective but says the GUI is unintuitive, documentation is thin, the community is small and highly technical, and support is hard to access without the paid version (rated 6 out of 10).",
-        "분석 사용자는 유능하고 비용 효율적이라고 평가하면서도 GUI가 직관적이지 않고 문서가 부실하며, 커뮤니티가 작고 기술적이고 유료 버전 없이는 지원에 접근하기 어렵다고 했다(10점 만점에 6점)."
+        "A reviewer sees little UI improvement and finds it too hard to debug problems or understand the different paths through the tool.",
+        "리뷰어는 UI 개선이 거의 보이지 않았고, 문제를 디버깅하거나 여러 경로를 이해하기가 너무 어렵다고 평가했다."
+      ]
+    },
+    {
+      "id": "g2-camunda-13762099",
+      "topic": "onboarding",
+      "url": "https://www.g2.com/products/camunda/reviews/camunda-review-13762099",
+      "rating": 5,
+      "titleI18n": [
+        "Camunda 8: Modern and Cloud-Native Orchestration for Complex Enterprise Processes",
+        "Camunda 8: 복잡한 엔터프라이즈 프로세스를 위한 현대적·클라우드 네이티브 오케스트레이션"
+      ],
+      "summary": [
+        "A loan-systems manager rates Camunda 8 as a mature BPMN/Zeebe-based platform for complex cross-system processes, but says migrating from Camunda 7 needs careful planning and solid Kubernetes/DevOps skills.",
+        "대출 시스템 관리자는 Camunda 8을 BPMN·Zeebe 기반의 성숙한 크로스 시스템 오케스트레이션 플랫폼으로 평가하면서도, Camunda 7에서의 마이그레이션에는 계획과 Kubernetes·DevOps 역량이 필요하다고 말했다."
       ]
     },
     {
@@ -652,20 +330,6 @@
       "summary": [
         "A reviewer complains that Camunda cannot even provide a Windows installer, only a zip file, and that the learning curve starts at installation.",
         "리뷰어는 Camunda가 Windows 설치 프로그램도 없이 zip 파일만 제공한다며, 설치 단계부터 학습 곡선이 시작된다고 불만을 토로했다."
-      ]
-    },
-    {
-      "id": "gartner-verified-20260616",
-      "topic": "support",
-      "url": "https://www.gartner.com/reviews/product/camunda-881347480",
-      "rating": 5,
-      "titleI18n": [
-        "camunda delivers enterprise-grade process orchestration with seamless spring boot integration and production ready performance",
-        "Camunda, 매끄러운 Spring Boot 통합과 프로덕션급 성능의 엔터프라이즈 프로세스 오케스트레이션"
-      ],
-      "summary": [
-        "A senior software developer in banking says Camunda is a solid enterprise-grade BPM engine that faithfully implements BPMN/DMN with strong Java/Spring Boot support, but notes error-prone initial setup, limited advanced BPMN documentation and breaking changes on upgrades.",
-        "은행권 선임 소프트웨어 개발자는 Camunda가 BPMN·DMN을 충실히 구현하고 Java·Spring Boot 지원이 강한 프로덕션급 엔진이라고 평가하면서도, 초기 설정이 까다롭고 고급 BPMN 문서가 부족하며 업그레이드 시 호환성이 깨지는 변경이 있다고 지적했다."
       ]
     }
   ]
